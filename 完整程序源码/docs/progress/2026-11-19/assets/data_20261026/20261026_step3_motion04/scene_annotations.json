@@ -1,0 +1,25 @@
+{
+  "source": "direct_user_message_in_this_chat",
+  "user_message_verbatim": "但是采集数据时雷达前有人经过，可以将其考虑进移动目标",
+  "scene_type": "static_background_with_reported_dynamic_people",
+  "dynamic_objects": [
+    {
+      "class": "person",
+      "motion": "passing_in_front_of_lidar",
+      "object_count": null,
+      "time_intervals_host_ns": null,
+      "bounding_boxes": null,
+      "trajectory": null,
+      "detection_status": "user_report_only_not_algorithmically_detected"
+    }
+  ],
+  "raw_data_modified": false,
+  "downstream_localization_policy": {
+    "ego_motion_compensation_before_dynamic_classification": true,
+    "dynamic_points": "identify and mask or downweight during registration/mapping",
+    "dynamic_target_tracking": "separate optional output; not implemented in Step 3"
+  },
+  "limitations": [
+    "Passing interval is unknown; no frame-specific human label or target trajectory is invented."
+  ]
+}

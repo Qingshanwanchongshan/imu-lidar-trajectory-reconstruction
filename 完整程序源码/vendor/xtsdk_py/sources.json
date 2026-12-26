@@ -1,0 +1,43 @@
+{
+  "repo": "https://github.com/XT-Toffuture/xtsdk_py",
+  "commit": "1770ebe479dc9bdfcdff090f9b02fd61d76ebd6a",
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/XT-Toffuture/xtsdk_py/1770ebe479dc9bdfcdff090f9b02fd61d76ebd6a/README.md",
+      "path": "README.md",
+      "sha256": "4ab10f6da3ef19eed4aa85565190e018238df483c2266ad74a1f04bafcdbe073",
+      "bytes": 7822
+    },
+    {
+      "url": "https://raw.githubusercontent.com/XT-Toffuture/xtsdk_py/1770ebe479dc9bdfcdff090f9b02fd61d76ebd6a/README_EN.md",
+      "path": "README_EN.md",
+      "sha256": "49559af2e60c5a715010ad7eb55d031aa90566b8ca96c0658b0c8dbaff495ec1",
+      "bytes": 5329
+    },
+    {
+      "url": "https://raw.githubusercontent.com/XT-Toffuture/xtsdk_py/1770ebe479dc9bdfcdff090f9b02fd61d76ebd6a/ChangeList.md",
+      "path": "ChangeList.md",
+      "sha256": "bdf0d31c061984eac8047706315e97457352c3ba063d2e4983bfe29107337d00",
+      "bytes": 608
+    },
+    {
+      "url": "https://raw.githubusercontent.com/XT-Toffuture/xtsdk_py/1770ebe479dc9bdfcdff090f9b02fd61d76ebd6a/lib/win32/xintan_sdk.cp312-win_amd64.pyd",
+      "path": "lib/win32/xintan_sdk.cp312-win_amd64.pyd",
+      "sha256": "a6155b3789f16705459ccc3d7632d3334f5678bc6e8ad304e8951bd3cf909ea2",
+      "bytes": 827392
+    },
+    {
+      "url": "https://raw.githubusercontent.com/XT-Toffuture/xtsdk_py/1770ebe479dc9bdfcdff090f9b02fd61d76ebd6a/lib/win32/xtsdk_shared.dll",
+      "path": "lib/win32/xtsdk_shared.dll",
+      "sha256": "3ffb54198de4833f28f946a499e18148b2fb40e02dfa6b01d29609b375cb817f",
+      "bytes": 27136
+    },
+    {
+      "url": "https://raw.githubusercontent.com/XT-Toffuture/xtsdk_py/1770ebe479dc9bdfcdff090f9b02fd61d76ebd6a/lib/win32/opencv_world460.dll",
+      "path": "lib/win32/opencv_world460.dll",
+      "sha256": "012b3b79f380a5d813b78d836bf9f378b6f79f514b413996a7c2af8b800cb122",
+      "bytes": 64350720
+    }
+  ],
+  "license_notice": "No LICENSE file is published in repository. Upstream README states 本代码为机密资料. Original notices preserved; no license grant inferred."
+}

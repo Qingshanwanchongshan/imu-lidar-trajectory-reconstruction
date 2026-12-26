@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "session_id": "20261026_imu_calibration_01",
+  "data_kind": "real_measurement",
+  "sensor_model_user_reported": "Wheeltec / Yesense H-30",
+  "port": "COM5",
+  "baud_rate": 460800,
+  "faces": {
+    "+z": {
+      "capture_dir": "D:/IIRE/data/20261026_imu_calibration_01/z_pos_retry01_raw",
+      "operator_confirmation": "Z positive axis upward; fixed on support and hands released",
+      "accepted_for_preparation": true
+    },
+    "-z": {
+      "capture_dir": "D:\\IIRE\\data\\20261026_imu_calibration_01\\z_neg_raw",
+      "operator_confirmation": "Z positive axis downward; fixed on support and hands released",
+      "accepted_for_preparation": true
+    }
+  },
+  "excluded_captures": [
+    {
+      "capture_dir": "D:/IIRE/data/20261026_imu_calibration_01/z_pos_raw",
+      "reason": "Persistent motion: trimmed gyro vector sample standard deviation about 0.02146 rad/s exceeds 0.01 rad/s engineering screening threshold. Raw evidence retained."
+    }
+  ],
+  "selection_policy": "Discard fixed first and last 2 seconds of each accepted capture; use earlier 75% of retained host-time span for fit and later 25% for holdout; preserve all samples and repeated receive timestamps.",
+  "time_basis": "Serial read completion timestamps, not sensor sample timestamps",
+  "gyro_scale_reference_available": null,
+  "calibration_completed": false,
+  "status": "stopped_after_two_z_faces_at_user_request",
+  "remaining_faces": [
+    "+x",
+    "-x",
+    "+y",
+    "-y"
+  ]
+}

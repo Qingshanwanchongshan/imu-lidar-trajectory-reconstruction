@@ -1,0 +1,76 @@
+[
+  {
+    "file": "D:\\IIRE\\reference\\H30\\1.WHEELTEC H30 Series Inertial Navigation User Manual（English）.pdf",
+    "repository": "Seeed-Projects/WHEELTEC-H30-IMU",
+    "repository_tree_sha": "1983d788604d8b4b9a8b6714eef37387721b4662",
+    "path": "1.User Manual/1.WHEELTEC H30 Series Inertial Navigation User Manual（English）.pdf",
+    "source_url": "https://github.com/Seeed-Projects/WHEELTEC-H30-IMU/blob/1983d788604d8b4b9a8b6714eef37387721b4662/1.User%20Manual/1.WHEELTEC%20H30%20Series%20Inertial%20Navigation%20User%20Manual%EF%BC%88English%EF%BC%89.pdf",
+    "download_url": "https://raw.githubusercontent.com/Seeed-Projects/WHEELTEC-H30-IMU/1983d788604d8b4b9a8b6714eef37387721b4662/1.User%20Manual/1.WHEELTEC%20H30%20Series%20Inertial%20Navigation%20User%20Manual%EF%BC%88English%EF%BC%89.pdf",
+    "size_bytes": 2159795,
+    "sha256": "4e134b616b81bc18c8858b02a72ff7cba10e3cbbb672bdf1212eeb2129ec6ee4",
+    "pdf_pages": 27
+  },
+  {
+    "file": "D:\\IIRE\\reference\\H30\\4.YESENSE Communication Protocol Document（English）.pdf",
+    "repository": "Seeed-Projects/WHEELTEC-H30-IMU",
+    "repository_tree_sha": "1983d788604d8b4b9a8b6714eef37387721b4662",
+    "path": "1.User Manual/4.YESENSE Communication Protocol Document（English）.pdf",
+    "source_url": "https://github.com/Seeed-Projects/WHEELTEC-H30-IMU/blob/1983d788604d8b4b9a8b6714eef37387721b4662/1.User%20Manual/4.YESENSE%20Communication%20Protocol%20Document%EF%BC%88English%EF%BC%89.pdf",
+    "download_url": "https://raw.githubusercontent.com/Seeed-Projects/WHEELTEC-H30-IMU/1983d788604d8b4b9a8b6714eef37387721b4662/1.User%20Manual/4.YESENSE%20Communication%20Protocol%20Document%EF%BC%88English%EF%BC%89.pdf",
+    "size_bytes": 223758,
+    "sha256": "76370dc3b6f0c7c8ce8a63b1ff520ba7f53cdc9c7bdf2794db4b46975a9ef5a4",
+    "pdf_pages": 20
+  },
+  {
+    "file": "D:\\IIRE\\reference\\H30\\5.YIS data protocol routine description（Chinese）.pdf",
+    "repository": "Seeed-Projects/WHEELTEC-H30-IMU",
+    "repository_tree_sha": "1983d788604d8b4b9a8b6714eef37387721b4662",
+    "path": "1.User Manual/5.YIS data protocol routine description（Chinese）.pdf",
+    "source_url": "https://github.com/Seeed-Projects/WHEELTEC-H30-IMU/blob/1983d788604d8b4b9a8b6714eef37387721b4662/1.User%20Manual/5.YIS%20data%20protocol%20routine%20description%EF%BC%88Chinese%EF%BC%89.pdf",
+    "download_url": "https://raw.githubusercontent.com/Seeed-Projects/WHEELTEC-H30-IMU/1983d788604d8b4b9a8b6714eef37387721b4662/1.User%20Manual/5.YIS%20data%20protocol%20routine%20description%EF%BC%88Chinese%EF%BC%89.pdf",
+    "size_bytes": 280764,
+    "sha256": "e644558559a52399d7fcda4cefdfa422a91229d6f5ac4bfdae689f6a71efa44e",
+    "pdf_pages": 2
+  },
+  {
+    "file": "D:\\IIRE\\reference\\H30\\WHEELTEC H30 Series Inertial Navigation User Manual（Chinese）.pdf",
+    "repository": "Seeed-Projects/WHEELTEC-H30-IMU",
+    "repository_tree_sha": "1983d788604d8b4b9a8b6714eef37387721b4662",
+    "path": "1.User Manual/WHEELTEC H30 Series Inertial Navigation User Manual（Chinese）.pdf",
+    "source_url": "https://github.com/Seeed-Projects/WHEELTEC-H30-IMU/blob/1983d788604d8b4b9a8b6714eef37387721b4662/1.User%20Manual/WHEELTEC%20H30%20Series%20Inertial%20Navigation%20User%20Manual%EF%BC%88Chinese%EF%BC%89.pdf",
+    "download_url": "https://raw.githubusercontent.com/Seeed-Projects/WHEELTEC-H30-IMU/1983d788604d8b4b9a8b6714eef37387721b4662/1.User%20Manual/WHEELTEC%20H30%20Series%20Inertial%20Navigation%20User%20Manual%EF%BC%88Chinese%EF%BC%89.pdf",
+    "size_bytes": 2284787,
+    "sha256": "8183f6901eb42e1735e452b1d049addb4cee7e5112aa4ab07a02653e2216839f",
+    "pdf_pages": 23
+  },
+  {
+    "file": "D:\\IIRE\\reference\\H30\\yesense_imu.zip",
+    "repository": "Seeed-Projects/WHEELTEC-H30-IMU",
+    "repository_tree_sha": "1983d788604d8b4b9a8b6714eef37387721b4662",
+    "path": "2.ROS_SDK/yesense_imu.zip",
+    "source_url": "https://github.com/Seeed-Projects/WHEELTEC-H30-IMU/blob/1983d788604d8b4b9a8b6714eef37387721b4662/2.ROS_SDK/yesense_imu.zip",
+    "download_url": "https://raw.githubusercontent.com/Seeed-Projects/WHEELTEC-H30-IMU/1983d788604d8b4b9a8b6714eef37387721b4662/2.ROS_SDK/yesense_imu.zip",
+    "size_bytes": 30424,
+    "sha256": "54d54d8e8ea47445a4205febee02ac6a9e6415c4d07c3f6db7f2795e5ea827b7"
+  },
+  {
+    "file": "D:\\IIRE\\reference\\H30\\yesense_ros2.zip",
+    "repository": "Seeed-Projects/WHEELTEC-H30-IMU",
+    "repository_tree_sha": "1983d788604d8b4b9a8b6714eef37387721b4662",
+    "path": "2.ROS_SDK/yesense_ros2.zip",
+    "source_url": "https://github.com/Seeed-Projects/WHEELTEC-H30-IMU/blob/1983d788604d8b4b9a8b6714eef37387721b4662/2.ROS_SDK/yesense_ros2.zip",
+    "download_url": "https://raw.githubusercontent.com/Seeed-Projects/WHEELTEC-H30-IMU/1983d788604d8b4b9a8b6714eef37387721b4662/2.ROS_SDK/yesense_ros2.zip",
+    "size_bytes": 28355,
+    "sha256": "e7d2dd4f23c382b4e18d697f52ba336e34c0581e7392c29ef81428237d98be28"
+  },
+  {
+    "file": "D:\\IIRE\\reference\\H30\\Yesense_Decode.py",
+    "repository": "Seeed-Projects/WHEELTEC-H30-IMU",
+    "repository_tree_sha": "1983d788604d8b4b9a8b6714eef37387721b4662",
+    "path": "6.Routines related to the inertial navigation module/3.Python routine/Yesense_Decode.py",
+    "source_url": "https://github.com/Seeed-Projects/WHEELTEC-H30-IMU/blob/1983d788604d8b4b9a8b6714eef37387721b4662/6.Routines%20related%20to%20the%20inertial%20navigation%20module/3.Python%20routine/Yesense_Decode.py",
+    "download_url": "https://raw.githubusercontent.com/Seeed-Projects/WHEELTEC-H30-IMU/1983d788604d8b4b9a8b6714eef37387721b4662/6.Routines%20related%20to%20the%20inertial%20navigation%20module/3.Python%20routine/Yesense_Decode.py",
+    "size_bytes": 18057,
+    "sha256": "4a75b7c89db7a67519a8d1fba630ea67df6de8674d8baed8a78e2b347dbe3fe7"
+  }
+]

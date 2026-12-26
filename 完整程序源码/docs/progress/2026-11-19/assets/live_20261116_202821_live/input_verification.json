@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "expected_source_counts": {
+    "imu": 20501,
+    "points": 967
+  },
+  "observed_ros_counts": {
+    "imu": 20501,
+    "points": 967
+  },
+  "count_check_scope": "ROS monitor input subscriptions; GLIM internal IMU count is not instrumented"
+}

@@ -1,0 +1,2 @@
+﻿paired,route,seed,modules,mode,policy,input_sha,lidar,imu,poses,p95,f_xy,f_dz,f_xyz,f_zpp,f_z90,g_xy,g_dz,g_xyz,g_zpp,g_z90,tested,accepted,completed,ready_before,ready_after,wait_ms,refine_ms,cost_before,cost_after
+F051,B3,5490,A,selective,refined,bbba3dc8f1c96ab3bcbc48c8e9e63f1d20e07c544ef10b587637b90edf7a198a,1594,33115,1564,83.2471363,0.6978302,1.246086,1.4281797,0.632726,0.4735179,0.2811578,0.254083,0.3789563,0.757937,0.6783085,30,8,1,0,1,28.0114,14.101078,153.648907145843,149.188311782544

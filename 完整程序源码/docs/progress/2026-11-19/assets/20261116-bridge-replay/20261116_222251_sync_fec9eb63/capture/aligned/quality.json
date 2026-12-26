@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "failures": [],
+  "synchronization_level": "host_receive_time_only",
+  "declared_common_host_clock_id": "LAPTOP-4PU6RKKI:QPC:79e0398a96574637b16b00a2e003f3b3",
+  "hardware_sync_verified": false,
+  "device_clock_alignment_verified": false,
+  "sensor_sampling_times_estimated": false,
+  "max_imu_gap_ms_engineering_threshold": 20,
+  "imu": {
+    "samples": 24959,
+    "first_host_ns": 215369594774800,
+    "last_host_ns": 215494381838300,
+    "receive_coverage_s": 124.7870635,
+    "frame_count_rate_hz_over_receive_coverage": 200.0047064173443,
+    "distinct_receive_times": 24944,
+    "equal_receive_time_transitions": 15,
+    "positive_receive_intervals_ms": {
+      "count": 24943,
+      "mean": 5.002889127210039,
+      "p95": 5.2593,
+      "max": 16.7833
+    },
+    "device_timestamp_samples": 24959,
+    "sequence_increment_anomalies": 1,
+    "sequence_anomaly_examples": [
+      {
+        "frame_index": 23134,
+        "previous": 30609,
+        "current": 1,
+        "expected": 30610
+      }
+    ],
+    "sequence_note": "H-30 uses 60000 to 1 rollover; XT-M60 uint16 frame ID uses 65535 to 0 rollover. Unexpected transitions may include resets and do not alone prove packet loss."
+  },
+  "lidar": {
+    "samples": 1189,
+    "first_host_ns": 215375436786100,
+    "last_host_ns": 215494326449400,
+    "receive_coverage_s": 118.8896633,
+    "frame_count_rate_hz_over_receive_coverage": 9.99245827622762,
+    "distinct_receive_times": 1189,
+    "equal_receive_time_transitions": 0,
+    "positive_receive_intervals_ms": {
+      "count": 1188,
+      "mean": 100.07547415824916,
+      "p95": 128.4824,
+      "max": 156.7272
+    },
+    "device_timestamp_samples": 1189,
+    "sequence_increment_anomalies": 2,
+    "sequence_anomaly_examples": [
+      {
+        "frame_index": 668,
+        "previous": 668,
+        "current": 670,
+        "expected": 669
+      },
+      {
+        "frame_index": 1027,
+        "previous": 1028,
+        "current": 1030,
+        "expected": 1029
+      }
+    ],
+    "sequence_note": "H-30 uses 60000 to 1 rollover; XT-M60 uint16 frame ID uses 65535 to 0 rollover. Unexpected transitions may include resets and do not alone prove packet loss."
+  },
+  "imu_valid_six_axis_samples": 24959,
+  "imu_excluded_samples": 0,
+  "common_receive_coverage_start_ns": 215375436786100,
+  "common_receive_coverage_end_ns": 215494326449400,
+  "common_receive_coverage_s": 118.8896633,
+  "common_coverage_at_least_180_s": false,
+  "imu_gaps_intersecting_common_coverage_ms": {
+    "count": 23766,
+    "mean": 5.002735567617605,
+    "p95": 5.2588,
+    "max": 16.7833
+  },
+  "imu_common_gaps_above_threshold": 0,
+  "lidar_frames_matched": 1189,
+  "lidar_frames_unusable": 0,
+  "lidar_receive_time_alignment_coverage_ratio": 1.0,
+  "nearest_imu_absolute_receive_difference_ms": {
+    "count": 1189,
+    "mean": 1.3218942809083263,
+    "p95": 2.4002,
+    "max": 4.0378
+  },
+  "effective_motion_duration_s_verified": null,
+  "two_motion_modes_verified": false,
+  "limitations": [
+    "Timestamps are real host receive completions, not sensor sampling times. Transport, USB/network buffering and scheduling latency remain.",
+    "Duplicate receive timestamps are preserved. Group index boundaries refer to original IMU frame indexes; invalid six-axis rows within that span remain excluded.",
+    "Nearest ties choose the earlier receive-time group. Signed difference is IMU receive time minus recorded lidar host timestamp. Consult capture metadata for the exact receive/callback reference point.",
+    "Intervals include valid IMU samples in (previous lidar receive time, current lidar receive time]. The first frame has no preceding interval.",
+    "Nearest-group fields on unusable rows are diagnostic evidence only; no interpolation, extrapolation, gap bridging or device-clock mapping is performed.",
+    "A 20 ms default gap is an engineering check, not a hardware accuracy claim. Observed receive rate is not a verified sensor sampling frequency.",
+    "Common coverage does not establish effective motion duration, motion modes, rigid integration, or completion of the whole course Step 3."
+  ],
+  "inputs": {
+    "imu": "D:\\资料\\作业\\智能机器人\\26-27-intelligent-interactive-robot-trajectory-reconstruction\\data\\20261116_222251_sync_fec9eb63\\imu\\decoded.csv",
+    "lidar": "D:\\资料\\作业\\智能机器人\\26-27-intelligent-interactive-robot-trajectory-reconstruction\\data\\20261116_222251_sync_fec9eb63\\lidar_index.csv"
+  }
+}

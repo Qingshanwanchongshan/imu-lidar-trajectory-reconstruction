@@ -1,0 +1,173 @@
+[2026-11-16 13:31:57.219] [glim] [info] config_path: /work/config
+[2026-11-16 13:31:57.263] [glim] [info] load libodometry_estimation_cpu.so
+[2026-11-16 13:31:57.304] [glim] [info] load librviz_viewer.so
+[2026-11-16 13:32:04.119] [glim] [warning] per-point timestamps are not given!!
+[2026-11-16 13:32:04.120] [glim] [warning] use pseudo per-point timestamps based on the order of points
+[2026-11-16 13:32:07.232] [odom] [info] initial IMU state estimation result
+[2026-11-16 13:32:07.234] [odom] [info] T_world_imu=se3(0.025387,-0.028670,0.016537,-0.481014,0.505987,0.530005,-0.481350)
+[2026-11-16 13:32:07.235] [odom] [info] v_world_imu=vec(-0.005172,0.014104,0.019729)
+[2026-11-16 13:32:07.237] [odom] [info] imu_bias=vec(-0.000000,0.000001,0.000000,-0.000951,0.002794,-0.001393)
+[2026-11-16 13:32:26.715] [odom] [warning] IMU prediction is not good.
+[2026-11-16 13:32:26.717] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-11-16 13:32:26.718] [odom] [warning] IMU validation results:
+[2026-11-16 13:32:26.720] [odom] [warning] num_validations=64
+[2026-11-16 13:32:26.722] [odom] [warning] No-IMU errors rot=0.442 +- 0.380 deg, trans=0.010 +- 0.008 m, vel=0.032 +- 0.072 m/s
+[2026-11-16 13:32:26.723] [odom] [warning] IMU errors rot=0.307 +- 0.234 deg, trans=0.011 +- 0.008 m, vel=0.032 +- 0.071 m/s
+[2026-11-16 13:32:26.724] [odom] [warning] IMU better ratios rot=0.72, trans=0.16, vel=0.38
+[2026-11-16 13:32:33.565] [odom] [warning] IMU prediction is not good.
+[2026-11-16 13:32:33.567] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-11-16 13:32:33.568] [odom] [warning] IMU validation results:
+[2026-11-16 13:32:33.570] [odom] [warning] num_validations=128
+[2026-11-16 13:32:33.571] [odom] [warning] No-IMU errors rot=0.547 +- 0.531 deg, trans=0.010 +- 0.007 m, vel=0.031 +- 0.053 m/s
+[2026-11-16 13:32:33.572] [odom] [warning] IMU errors rot=0.366 +- 0.252 deg, trans=0.011 +- 0.007 m, vel=0.027 +- 0.051 m/s
+[2026-11-16 13:32:33.574] [odom] [warning] IMU better ratios rot=0.67, trans=0.20, vel=0.52
+[2026-11-16 13:32:40.470] [odom] [warning] IMU prediction is not good.
+[2026-11-16 13:32:40.472] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-11-16 13:32:40.474] [odom] [warning] IMU validation results:
+[2026-11-16 13:32:40.475] [odom] [warning] num_validations=192
+[2026-11-16 13:32:40.476] [odom] [warning] No-IMU errors rot=0.579 +- 0.494 deg, trans=0.011 +- 0.007 m, vel=0.033 +- 0.045 m/s
+[2026-11-16 13:32:40.478] [odom] [warning] IMU errors rot=0.375 +- 0.247 deg, trans=0.012 +- 0.007 m, vel=0.028 +- 0.043 m/s
+[2026-11-16 13:32:40.479] [odom] [warning] IMU better ratios rot=0.69, trans=0.21, vel=0.57
+[2026-11-16 13:32:46.834] [odom] [warning] IMU prediction is not good.
+[2026-11-16 13:32:46.836] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-11-16 13:32:46.838] [odom] [warning] IMU validation results:
+[2026-11-16 13:32:46.839] [odom] [warning] num_validations=256
+[2026-11-16 13:32:46.841] [odom] [warning] No-IMU errors rot=0.604 +- 0.484 deg, trans=0.015 +- 0.012 m, vel=0.034 +- 0.041 m/s
+[2026-11-16 13:32:46.842] [odom] [warning] IMU errors rot=0.382 +- 0.237 deg, trans=0.016 +- 0.013 m, vel=0.037 +- 0.043 m/s
+[2026-11-16 13:32:46.844] [odom] [warning] IMU better ratios rot=0.71, trans=0.18, vel=0.49
+[2026-11-16 13:32:53.233] [odom] [warning] IMU prediction is not good.
+[2026-11-16 13:32:53.235] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-11-16 13:32:53.236] [odom] [warning] IMU validation results:
+[2026-11-16 13:32:53.237] [odom] [warning] num_validations=320
+[2026-11-16 13:32:53.239] [odom] [warning] No-IMU errors rot=0.608 +- 0.459 deg, trans=0.014 +- 0.011 m, vel=0.035 +- 0.038 m/s
+[2026-11-16 13:32:53.240] [odom] [warning] IMU errors rot=0.399 +- 0.257 deg, trans=0.015 +- 0.012 m, vel=0.035 +- 0.040 m/s
+[2026-11-16 13:32:53.241] [odom] [warning] IMU better ratios rot=0.71, trans=0.25, vel=0.53
+[2026-11-16 13:32:59.922] [odom] [warning] IMU prediction is not good.
+[2026-11-16 13:32:59.924] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-11-16 13:32:59.925] [odom] [warning] IMU validation results:
+[2026-11-16 13:32:59.926] [odom] [warning] num_validations=384
+[2026-11-16 13:32:59.928] [odom] [warning] No-IMU errors rot=0.614 +- 0.451 deg, trans=0.014 +- 0.011 m, vel=0.036 +- 0.036 m/s
+[2026-11-16 13:32:59.929] [odom] [warning] IMU errors rot=0.413 +- 0.269 deg, trans=0.015 +- 0.012 m, vel=0.034 +- 0.037 m/s
+[2026-11-16 13:32:59.930] [odom] [warning] IMU better ratios rot=0.70, trans=0.29, vel=0.56
+[2026-11-16 13:33:06.342] [odom] [warning] IMU prediction is not good.
+[2026-11-16 13:33:06.344] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-11-16 13:33:06.345] [odom] [warning] IMU validation results:
+[2026-11-16 13:33:06.346] [odom] [warning] num_validations=448
+[2026-11-16 13:33:06.348] [odom] [warning] No-IMU errors rot=0.636 +- 0.465 deg, trans=0.015 +- 0.011 m, vel=0.035 +- 0.035 m/s
+[2026-11-16 13:33:06.349] [odom] [warning] IMU errors rot=0.429 +- 0.276 deg, trans=0.016 +- 0.012 m, vel=0.035 +- 0.036 m/s
+[2026-11-16 13:33:06.351] [odom] [warning] IMU better ratios rot=0.69, trans=0.26, vel=0.53
+[2026-11-16 13:33:12.847] [odom] [warning] IMU prediction is not good.
+[2026-11-16 13:33:12.849] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-11-16 13:33:12.850] [odom] [warning] IMU validation results:
+[2026-11-16 13:33:12.851] [odom] [warning] num_validations=512
+[2026-11-16 13:33:12.853] [odom] [warning] No-IMU errors rot=0.657 +- 0.473 deg, trans=0.015 +- 0.010 m, vel=0.036 +- 0.036 m/s
+[2026-11-16 13:33:12.855] [odom] [warning] IMU errors rot=0.455 +- 0.304 deg, trans=0.016 +- 0.011 m, vel=0.035 +- 0.034 m/s
+[2026-11-16 13:33:12.856] [odom] [warning] IMU better ratios rot=0.67, trans=0.28, vel=0.55
+[2026-11-16 13:33:19.232] [odom] [warning] IMU prediction is not good.
+[2026-11-16 13:33:19.234] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-11-16 13:33:19.235] [odom] [warning] IMU validation results:
+[2026-11-16 13:33:19.237] [odom] [warning] num_validations=576
+[2026-11-16 13:33:19.238] [odom] [warning] No-IMU errors rot=0.684 +- 0.477 deg, trans=0.015 +- 0.011 m, vel=0.038 +- 0.035 m/s
+[2026-11-16 13:33:19.239] [odom] [warning] IMU errors rot=0.487 +- 0.339 deg, trans=0.016 +- 0.012 m, vel=0.036 +- 0.034 m/s
+[2026-11-16 13:33:19.241] [odom] [warning] IMU better ratios rot=0.67, trans=0.27, vel=0.55
+[2026-11-16 13:33:25.626] [odom] [warning] IMU prediction is not good.
+[2026-11-16 13:33:25.627] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-11-16 13:33:25.629] [odom] [warning] IMU validation results:
+[2026-11-16 13:33:25.630] [odom] [warning] num_validations=640
+[2026-11-16 13:33:25.632] [odom] [warning] No-IMU errors rot=0.710 +- 0.494 deg, trans=0.016 +- 0.012 m, vel=0.038 +- 0.034 m/s
+[2026-11-16 13:33:25.633] [odom] [warning] IMU errors rot=0.502 +- 0.348 deg, trans=0.017 +- 0.013 m, vel=0.038 +- 0.036 m/s
+[2026-11-16 13:33:25.635] [odom] [warning] IMU better ratios rot=0.67, trans=0.25, vel=0.53
+[2026-11-16 13:33:32.316] [odom] [warning] IMU prediction is not good.
+[2026-11-16 13:33:32.317] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-11-16 13:33:32.319] [odom] [warning] IMU validation results:
+[2026-11-16 13:33:32.321] [odom] [warning] num_validations=704
+[2026-11-16 13:33:32.322] [odom] [warning] No-IMU errors rot=0.762 +- 0.551 deg, trans=0.017 +- 0.013 m, vel=0.040 +- 0.035 m/s
+[2026-11-16 13:33:32.323] [odom] [warning] IMU errors rot=0.573 +- 0.544 deg, trans=0.018 +- 0.014 m, vel=0.040 +- 0.037 m/s
+[2026-11-16 13:33:32.325] [odom] [warning] IMU better ratios rot=0.66, trans=0.25, vel=0.54
+[2026-11-16 13:33:38.751] [odom] [warning] IMU prediction is not good.
+[2026-11-16 13:33:38.753] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-11-16 13:33:38.754] [odom] [warning] IMU validation results:
+[2026-11-16 13:33:38.756] [odom] [warning] num_validations=768
+[2026-11-16 13:33:38.758] [odom] [warning] No-IMU errors rot=0.790 +- 0.567 deg, trans=0.017 +- 0.013 m, vel=0.040 +- 0.034 m/s
+[2026-11-16 13:33:38.759] [odom] [warning] IMU errors rot=0.661 +- 0.649 deg, trans=0.018 +- 0.014 m, vel=0.039 +- 0.036 m/s
+[2026-11-16 13:33:38.760] [odom] [warning] IMU better ratios rot=0.62, trans=0.25, vel=0.54
+[2026-11-16 13:33:44.127] [glim] [info] estimated scan duration: 0.08832526206970215
+[2026-11-16 13:33:45.157] [odom] [warning] IMU prediction is not good.
+[2026-11-16 13:33:45.159] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-11-16 13:33:45.160] [odom] [warning] IMU validation results:
+[2026-11-16 13:33:45.162] [odom] [warning] num_validations=832
+[2026-11-16 13:33:45.164] [odom] [warning] No-IMU errors rot=0.817 +- 0.577 deg, trans=0.017 +- 0.012 m, vel=0.040 +- 0.033 m/s
+[2026-11-16 13:33:45.165] [odom] [warning] IMU errors rot=0.688 +- 0.649 deg, trans=0.018 +- 0.013 m, vel=0.039 +- 0.035 m/s
+[2026-11-16 13:33:45.167] [odom] [warning] IMU better ratios rot=0.62, trans=0.25, vel=0.55
+[2026-11-16 13:33:51.553] [odom] [warning] IMU prediction is not good.
+[2026-11-16 13:33:51.555] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-11-16 13:33:51.556] [odom] [warning] IMU validation results:
+[2026-11-16 13:33:51.558] [odom] [warning] num_validations=896
+[2026-11-16 13:33:51.560] [odom] [warning] No-IMU errors rot=0.863 +- 0.619 deg, trans=0.016 +- 0.012 m, vel=0.040 +- 0.033 m/s
+[2026-11-16 13:33:51.562] [odom] [warning] IMU errors rot=0.793 +- 0.845 deg, trans=0.017 +- 0.013 m, vel=0.038 +- 0.034 m/s
+[2026-11-16 13:33:51.564] [odom] [warning] IMU better ratios rot=0.60, trans=0.26, vel=0.56
+[2026-11-16 13:33:57.962] [odom] [warning] IMU prediction is not good.
+[2026-11-16 13:33:57.964] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-11-16 13:33:57.965] [odom] [warning] IMU validation results:
+[2026-11-16 13:33:57.967] [odom] [warning] num_validations=960
+[2026-11-16 13:33:57.969] [odom] [warning] No-IMU errors rot=0.867 +- 0.614 deg, trans=0.016 +- 0.012 m, vel=0.040 +- 0.032 m/s
+[2026-11-16 13:33:57.970] [odom] [warning] IMU errors rot=0.796 +- 0.827 deg, trans=0.017 +- 0.013 m, vel=0.038 +- 0.033 m/s
+[2026-11-16 13:33:57.972] [odom] [warning] IMU better ratios rot=0.60, trans=0.25, vel=0.57
+[2026-11-16 13:34:04.380] [odom] [warning] IMU prediction is not good.
+[2026-11-16 13:34:04.381] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-11-16 13:34:04.382] [odom] [warning] IMU validation results:
+[2026-11-16 13:34:04.383] [odom] [warning] num_validations=1024
+[2026-11-16 13:34:04.385] [odom] [warning] No-IMU errors rot=0.896 +- 0.638 deg, trans=0.016 +- 0.012 m, vel=0.040 +- 0.031 m/s
+[2026-11-16 13:34:04.386] [odom] [warning] IMU errors rot=0.890 +- 0.923 deg, trans=0.018 +- 0.013 m, vel=0.038 +- 0.033 m/s
+[2026-11-16 13:34:04.387] [odom] [warning] IMU better ratios rot=0.57, trans=0.25, vel=0.56
+[2026-11-16 13:34:10.765] [odom] [warning] IMU prediction is not good.
+[2026-11-16 13:34:10.767] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-11-16 13:34:10.768] [odom] [warning] IMU validation results:
+[2026-11-16 13:34:10.769] [odom] [warning] num_validations=1088
+[2026-11-16 13:34:10.770] [odom] [warning] No-IMU errors rot=0.964 +- 0.791 deg, trans=0.019 +- 0.018 m, vel=0.045 +- 0.048 m/s
+[2026-11-16 13:34:10.772] [odom] [warning] IMU errors rot=0.941 +- 0.945 deg, trans=0.020 +- 0.019 m, vel=0.043 +- 0.047 m/s
+[2026-11-16 13:34:10.773] [odom] [warning] IMU better ratios rot=0.57, trans=0.24, vel=0.55
+[2026-11-16 13:34:17.191] [odom] [warning] IMU prediction is not good.
+[2026-11-16 13:34:17.192] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-11-16 13:34:17.194] [odom] [warning] IMU validation results:
+[2026-11-16 13:34:17.196] [odom] [warning] num_validations=1152
+[2026-11-16 13:34:17.197] [odom] [warning] No-IMU errors rot=0.974 +- 0.785 deg, trans=0.020 +- 0.018 m, vel=0.046 +- 0.048 m/s
+[2026-11-16 13:34:17.200] [odom] [warning] IMU errors rot=0.954 +- 0.930 deg, trans=0.021 +- 0.019 m, vel=0.046 +- 0.048 m/s
+[2026-11-16 13:34:17.202] [odom] [warning] IMU better ratios rot=0.57, trans=0.23, vel=0.53
+[2026-11-16 13:34:23.516] [odom] [warning] IMU prediction is not good.
+[2026-11-16 13:34:23.518] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-11-16 13:34:23.519] [odom] [warning] IMU validation results:
+[2026-11-16 13:34:23.521] [odom] [warning] num_validations=1216
+[2026-11-16 13:34:23.523] [odom] [warning] No-IMU errors rot=1.001 +- 0.800 deg, trans=0.021 +- 0.020 m, vel=0.047 +- 0.050 m/s
+[2026-11-16 13:34:23.524] [odom] [warning] IMU errors rot=1.005 +- 0.965 deg, trans=0.023 +- 0.021 m, vel=0.049 +- 0.051 m/s
+[2026-11-16 13:34:23.526] [odom] [warning] IMU better ratios rot=0.56, trans=0.22, vel=0.51
+[2026-11-16 13:34:29.939] [odom] [warning] IMU prediction is not good.
+[2026-11-16 13:34:29.941] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-11-16 13:34:29.942] [odom] [warning] IMU validation results:
+[2026-11-16 13:34:29.944] [odom] [warning] num_validations=1280
+[2026-11-16 13:34:29.945] [odom] [warning] No-IMU errors rot=1.018 +- 0.804 deg, trans=0.023 +- 0.022 m, vel=0.049 +- 0.052 m/s
+[2026-11-16 13:34:29.947] [odom] [warning] IMU errors rot=1.036 +- 0.969 deg, trans=0.024 +- 0.024 m, vel=0.052 +- 0.055 m/s
+[2026-11-16 13:34:29.948] [odom] [warning] IMU better ratios rot=0.55, trans=0.22, vel=0.51
+[2026-11-16 13:34:36.425] [odom] [warning] IMU prediction is not good.
+[2026-11-16 13:34:36.427] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-11-16 13:34:36.429] [odom] [warning] IMU validation results:
+[2026-11-16 13:34:36.431] [odom] [warning] num_validations=1344
+[2026-11-16 13:34:36.432] [odom] [warning] No-IMU errors rot=1.023 +- 0.806 deg, trans=0.022 +- 0.022 m, vel=0.049 +- 0.051 m/s
+[2026-11-16 13:34:36.434] [odom] [warning] IMU errors rot=1.055 +- 0.999 deg, trans=0.024 +- 0.023 m, vel=0.052 +- 0.054 m/s
+[2026-11-16 13:34:36.436] [odom] [warning] IMU better ratios rot=0.55, trans=0.22, vel=0.50
+[2026-11-16 13:34:42.851] [odom] [warning] IMU prediction is not good.
+[2026-11-16 13:34:42.852] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-11-16 13:34:42.854] [odom] [warning] IMU validation results:
+[2026-11-16 13:34:42.855] [odom] [warning] num_validations=1408
+[2026-11-16 13:34:42.857] [odom] [warning] No-IMU errors rot=1.037 +- 0.805 deg, trans=0.022 +- 0.021 m, vel=0.048 +- 0.051 m/s
+[2026-11-16 13:34:42.858] [odom] [warning] IMU errors rot=1.088 +- 1.020 deg, trans=0.024 +- 0.023 m, vel=0.051 +- 0.053 m/s
+[2026-11-16 13:34:42.860] [odom] [warning] IMU better ratios rot=0.54, trans=0.21, vel=0.50
+[2026-11-16 13:34:49.336] [odom] [warning] IMU prediction is not good.
+[2026-11-16 13:34:49.338] [odom] [warning] Possibly T_lidar_imu is not accurate or IMU bias is not well estimated.
+[2026-11-16 13:34:49.339] [odom] [warning] IMU validation results:
+[2026-11-16 13:34:49.341] [odom] [warning] num_validations=1472
+[2026-11-16 13:34:49.342] [odom] [warning] No-IMU errors rot=1.069 +- 0.826 deg, trans=0.022 +- 0.021 m, vel=0.048 +- 0.050 m/s
+[2026-11-16 13:34:49.343] [odom] [warning] IMU errors rot=1.154 +- 1.074 deg, trans=0.024 +- 0.022 m, vel=0.051 +- 0.052 m/s
+[2026-11-16 13:34:49.345] [odom] [warning] IMU better ratios rot=0.53, trans=0.21, vel=0.50
+[INFO] [1794836094.272190860] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[2026-11-16 13:34:54.288] [glim] [info] waiting for odometry estimation

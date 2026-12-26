@@ -1,0 +1,895 @@
+{
+  "schema_version": 1,
+  "calibration_date": "2026-12-06",
+  "source_result_filename": "extrinsic_rot_result_20261206.json",
+  "source_result_sha256": "ee9f2a5e399edd9aad820db38e1abd635d0a078ed610a19e5eb9a28fd22992c6",
+  "reproduction_tool": "tools/calibrate_extrinsic_rot.py",
+  "capture": "data/20261206_1641_extrinsic_3axis_rot",
+  "imu_calibration_path": "config/calibration/h30_six_face_20261206.json",
+  "lidar_frames": 602,
+  "imu_frames": 13502,
+  "imu_calibration_sha256": "250f989dcea5d2fd182bf5e98f209d666e0719f2553a5075c2002172d7d312a9",
+  "clock_reconstruction": {
+    "reference_host_ns": 110518320757000,
+    "schedule_origin_host_ns": 110518400793700,
+    "lidar": {
+      "samples": 602,
+      "segments": 12,
+      "quantile": 10.0,
+      "slope": 1.0000278826504847,
+      "clock_drift_ppm": 27.882650484700733,
+      "intercept_s": -0.006096233474402776,
+      "env_fit_max_err_ms": 6.948825605615383,
+      "host_minus_rebuilt_ms": {
+        "mean": 16.232596835548172,
+        "median": 16.690303,
+        "p95": 35.58417659999998
+      },
+      "host_duplicate_count": 0,
+      "rebuilt_duplicate_count": 0,
+      "host_max_gap_ms": 141.2944,
+      "rebuilt_max_gap_ms": 102.002845
+    },
+    "imu": {
+      "samples": 13502,
+      "segments": 12,
+      "quantile": 10.0,
+      "slope": 1.0000163835159,
+      "clock_drift_ppm": 16.38351589994258,
+      "intercept_s": -5.837717847885948,
+      "env_fit_max_err_ms": 0.01047729131187225,
+      "host_minus_rebuilt_ms": {
+        "mean": 0.17926567923270625,
+        "median": 0.1077525,
+        "p95": 0.3444714999999998
+      },
+      "host_duplicate_count": 5,
+      "rebuilt_duplicate_count": 0,
+      "host_max_gap_ms": 10.2829,
+      "rebuilt_max_gap_ms": 5.001082
+    }
+  },
+  "session_bias": {
+    "stationary_window_s": [
+      0.0,
+      5.0
+    ],
+    "samples": 1000,
+    "six_face_bias_rad_s": [
+      0.0006541232079193557,
+      -0.001756238505965075,
+      -0.0007526340920781216
+    ],
+    "bg_session_residual_rad_s": [
+      -0.0003239174028708325,
+      0.0006722102489480238,
+      0.00024033566016136966
+    ],
+    "bg_session_residual_deg_s": [
+      -0.01855910009533748,
+      0.03851481021016015,
+      0.013770218993736918
+    ],
+    "combined_bias_rad_s": [
+      0.0003302058050485232,
+      -0.0010840282570170512,
+      -0.0005122984319167519
+    ],
+    "corrected_static_accel_mean_m_s2": [
+      -0.17061815478272854,
+      -0.0988626809091582,
+      9.818412021233536
+    ],
+    "corrected_static_accel_std_m_s2": [
+      0.019881273330563345,
+      0.030197191627924957,
+      0.023255280436056187
+    ],
+    "corrected_static_gyro_std_rad_s": [
+      0.001040334375457256,
+      0.0009665039295537131,
+      0.0007687611581267335
+    ]
+  },
+  "glim_direction_verification": {
+    "direction": "T_L_from_I",
+    "point_equation": "p_L = R_LI @ p_I + t_LI",
+    "angular_rate_equation": "omega_L = R_LI @ omega_I",
+    "tuple_order": [
+      "tx",
+      "ty",
+      "tz",
+      "qx",
+      "qy",
+      "qz",
+      "qw"
+    ],
+    "verified_rootfs": "/var/tmp/iire-glim-rootfs-c94b84fe0eb2",
+    "rootfs_source_relative": "root/ros2_ws/src",
+    "core_revision": "2262aafa2369acff6afab2268a7743aec7a7fa49",
+    "ros_revision": "4d4ec524ccf1b02aa09b0af2af767ecc54343798",
+    "evidence": [
+      {
+        "file": "glim/config/config_sensors.json",
+        "lines": [
+          32,
+          34
+        ],
+        "url": "https://github.com/koide3/glim/blob/2262aafa2369acff6afab2268a7743aec7a7fa49/config/config_sensors.json#L32-L34",
+        "text": "SE3 poses are written in the TUM format; p_lidar = T_lidar_imu * p_imu"
+      },
+      {
+        "file": "glim/src/glim/odometry/odometry_estimation_imu.cpp",
+        "lines": [
+          39,
+          39
+        ],
+        "url": "https://github.com/koide3/glim/blob/2262aafa2369acff6afab2268a7743aec7a7fa49/src/glim/odometry/odometry_estimation_imu.cpp#L39",
+        "text": "sensor_config.param<Eigen::Isometry3d>(\"sensors\", \"T_lidar_imu\", ...)"
+      },
+      {
+        "file": "glim/src/glim/odometry/odometry_estimation_imu.cpp",
+        "lines": [
+          186,
+          187
+        ],
+        "url": "https://github.com/koide3/glim/blob/2262aafa2369acff6afab2268a7743aec7a7fa49/src/glim/odometry/odometry_estimation_imu.cpp#L186-L187",
+        "text": "T_lidar_imu = init_state->T_lidar_imu; T_imu_lidar = T_lidar_imu.inverse();"
+      },
+      {
+        "file": "glim/src/glim/odometry/odometry_estimation_imu.cpp",
+        "lines": [
+          316,
+          318
+        ],
+        "url": "https://github.com/koide3/glim/blob/2262aafa2369acff6afab2268a7743aec7a7fa49/src/glim/odometry/odometry_estimation_imu.cpp#L316-L318",
+        "text": "T_world_lidar = T_world_imu * T_imu_lidar"
+      },
+      {
+        "file": "glim_ros2/src/glim_ros/glim_ros.cpp",
+        "lines": [
+          243,
+          243
+        ],
+        "url": "https://github.com/koide3/glim_ros2/blob/4d4ec524ccf1b02aa09b0af2af767ecc54343798/src/glim_ros/glim_ros.cpp#L243",
+        "text": "imu_stamp = msg->header.stamp.sec + msg->header.stamp.nanosec / 1e9 + imu_time_offset;"
+      }
+    ]
+  },
+  "method": {
+    "lidar_increment": "p_L,k = Delta_R_L,k @ p_L,k+span + Delta_t_L,k",
+    "extrinsic": "Delta_R_L = R_LI @ Delta_R_I @ R_LI.T",
+    "euler": "extrinsic xyz (roll, pitch, yaw), R = Rz(yaw) @ Ry(pitch) @ Rx(roll)",
+    "dt_ms": "added to both LiDAR endpoints when interpolating the unshifted IMU timeline",
+    "sender_imu_time_offset_ms": "added to IMU stamps before replay; equals -dt_ms",
+    "offset_search_ms": [
+      [
+        40.0,
+        150.0
+      ],
+      [
+        -150.0,
+        -40.0
+      ],
+      [
+        -150.0,
+        150.0
+      ]
+    ],
+    "coarse_ms": 2.0,
+    "fine_ms": 0.5,
+    "huber_deg": 0.6,
+    "motion_threshold_deg": 1.0,
+    "motion_threshold_reference_dt_ms": 0.0,
+    "validation_pair_boundary_rule": "both LiDAR endpoints must lie inside the fold with 150 ms guards"
+  },
+  "lidar_icp": {
+    "pcd_modes": [
+      "binary"
+    ],
+    "intensity_fallback_frames": 0,
+    "fingerprint": {
+      "lidar_index_sha256": "1ef3fa6fb64d077994b01990a91c24da1ca61cd6a26d0bb6f6401430caa9a8b2",
+      "capture_id": "bc04a495eb8c42109ca619a009e2e18d",
+      "icp_revision": 2,
+      "voxel_m": 0.08
+    },
+    "voxel_m": 0.08,
+    "minimum_intensity": 5.0,
+    "depth_limits_m": [
+      0.15,
+      10.0
+    ],
+    "per_span": {
+      "1": {
+        "counts": {
+          "ok": 551,
+          "nonconverged": 50
+        },
+        "total": 601,
+        "inlier_fraction": {
+          "mean": 0.8585682318905102,
+          "median": 0.8773181169757489,
+          "p95": 0.9535201423306646
+        },
+        "rmse_m": {
+          "mean": 0.014261233752692603,
+          "median": 0.014532813982999977,
+          "p95": 0.017207165953829325
+        },
+        "normal_condition": {
+          "mean": 2.3787937086693622,
+          "median": 2.124981695476178,
+          "p95": 4.186266459137752
+        },
+        "jacobian_condition": {
+          "mean": 11.5854154016661,
+          "median": 11.318940988079124,
+          "p95": 16.44855640787254
+        },
+        "stationary_pair_rotation_deg": {
+          "mean": 0.46098554407501124,
+          "median": 0.27208597896351194,
+          "p95": 1.760862506398525
+        }
+      },
+      "2": {
+        "counts": {
+          "ok": 538,
+          "nonconverged": 61,
+          "low_overlap": 1
+        },
+        "total": 600,
+        "inlier_fraction": {
+          "mean": 0.814666618775479,
+          "median": 0.8258534714230916,
+          "p95": 0.9508564047275169
+        },
+        "rmse_m": {
+          "mean": 0.015225468003934482,
+          "median": 0.015468759724880066,
+          "p95": 0.018585132452933188
+        },
+        "normal_condition": {
+          "mean": 2.3988349232912083,
+          "median": 2.1507397554239756,
+          "p95": 4.132583042970209
+        },
+        "jacobian_condition": {
+          "mean": 11.743822502890298,
+          "median": 11.54952325400966,
+          "p95": 16.31793009816942
+        },
+        "stationary_pair_rotation_deg": {
+          "mean": 0.8189752977896756,
+          "median": 0.4247721841925529,
+          "p95": 2.8506721186215263
+        }
+      }
+    },
+    "comparison": {
+      "pairs": 456,
+      "direct_vs_composed_deg": {
+        "mean": 0.33450718444958755,
+        "median": 0.25280522330776867,
+        "p95": 0.8523668077607327
+      }
+    }
+  },
+  "primary_span_frames": 2,
+  "primary_solution": {
+    "roll_pitch_yaw_deg": [
+      0.2685834085387487,
+      1.8471760364373158,
+      -3.096750128214001
+    ],
+    "quaternion_xyzw": [
+      0.002778218353290203,
+      0.01604969964646695,
+      -0.027055135256778745,
+      0.9995012297642645
+    ],
+    "dt_ms": -95.5,
+    "sender_imu_time_offset_ms": 95.5,
+    "at_grid_boundary": false,
+    "objective_deg2": 0.4563881672685798,
+    "matrix": [
+      [
+        0.9980208535949912,
+        0.05417246106142295,
+        0.03193305892133933
+      ],
+      [
+        -0.05399410278093251,
+        0.9985206023180377,
+        -0.00642211891086609
+      ],
+      [
+        -0.03223371921462386,
+        0.00468521173180274,
+        0.9994693772880793
+      ]
+    ],
+    "observability": {
+      "imu": {
+        "singular_values_rad": [
+          1.4061240065395266,
+          0.931835362224692,
+          0.7970520562823765
+        ],
+        "condition_number": 1.7641557981770897
+      },
+      "lidar": {
+        "singular_values_rad": [
+          1.4250247420722657,
+          0.9597880615268037,
+          0.747316470902313
+        ],
+        "condition_number": 1.9068557934387353
+      }
+    },
+    "fit_residual": {
+      "pairs": 412,
+      "identity": {
+        "geodesic": {
+          "mean": 0.6903163730618007,
+          "median": 0.5188359333011303,
+          "p95": 1.59341230572534
+        },
+        "roll": {
+          "mean": 0.32860613905904296,
+          "median": 0.2056213390399076,
+          "p95": 1.0480789679163915
+        },
+        "pitch": {
+          "mean": 0.4506990154277758,
+          "median": 0.31218441133871855,
+          "p95": 1.2302013878537266
+        },
+        "yaw": {
+          "mean": 0.2506342124406029,
+          "median": 0.19192281832550873,
+          "p95": 0.6443357978495275
+        }
+      },
+      "calibrated": {
+        "geodesic": {
+          "mean": 0.6318248986762556,
+          "median": 0.43759050034104563,
+          "p95": 1.4927824072562719
+        },
+        "roll": {
+          "mean": 0.3209992713238811,
+          "median": 0.1951113765700411,
+          "p95": 1.0186416467058244
+        },
+        "pitch": {
+          "mean": 0.41044723754602824,
+          "median": 0.25129559047089484,
+          "p95": 1.171805597765222
+        },
+        "yaw": {
+          "mean": 0.213968000310019,
+          "median": 0.1493995696128539,
+          "p95": 0.6112863836093779
+        }
+      }
+    }
+  },
+  "fixed_sender_plus_95ms": {
+    "roll_pitch_yaw_deg": [
+      0.269268846457974,
+      1.8371189767778364,
+      -3.0891311110126787
+    ],
+    "quaternion_xyzw": [
+      0.002780767810237515,
+      0.01596200187047486,
+      -0.0269886077941786,
+      0.9995044256410297
+    ],
+    "dt_ms": -95.0,
+    "sender_imu_time_offset_ms": 95.0,
+    "at_grid_boundary": false,
+    "objective_deg2": 0.45641846882843073,
+    "fit_residual": {
+      "pairs": 412,
+      "identity": {
+        "geodesic": {
+          "mean": 0.6900381453937348,
+          "median": 0.5177953165437731,
+          "p95": 1.5835617758922804
+        }
+      },
+      "calibrated": {
+        "geodesic": {
+          "mean": 0.632005779215555,
+          "median": 0.43350610824389224,
+          "p95": 1.5007935156511496
+        }
+      }
+    }
+  },
+  "six_face_plus_stationary_residual": {
+    "roll_pitch_yaw_deg": [
+      0.2636170880608317,
+      1.8474771741312572,
+      -3.0994372140926156
+    ],
+    "quaternion_xyzw": [
+      0.002735347988883372,
+      0.016053434662099388,
+      -0.02707788209261719,
+      0.9995006720399481
+    ],
+    "dt_ms": -95.5,
+    "sender_imu_time_offset_ms": 95.5,
+    "at_grid_boundary": false,
+    "objective_deg2": 0.4566116430830687,
+    "fit_residual": {
+      "pairs": 412,
+      "identity": {
+        "geodesic": {
+          "mean": 0.6904850529910579,
+          "median": 0.5166463893545413,
+          "p95": 1.5979899292480109
+        }
+      },
+      "calibrated": {
+        "geodesic": {
+          "mean": 0.6319492314113404,
+          "median": 0.43602355460857734,
+          "p95": 1.4933827388108873
+        }
+      }
+    }
+  },
+  "common_pairs_clock_comparison": {
+    "device_rebuilt": {
+      "roll_pitch_yaw_deg": [
+        0.27879741495215776,
+        1.849658897123737,
+        -3.085706593407078
+      ],
+      "quaternion_xyzw": [
+        0.0028663438159704587,
+        0.01606922063930642,
+        -0.026960283948052135,
+        0.9995032302652225
+      ],
+      "dt_ms": -95.5,
+      "sender_imu_time_offset_ms": 95.5,
+      "at_grid_boundary": false,
+      "objective_deg2": 0.4578660152669176,
+      "fit_residual": {
+        "pairs": 410,
+        "identity": {
+          "geodesic": {
+            "mean": 0.6915383124648212,
+            "median": 0.5188359333011303,
+            "p95": 1.5954542588651501
+          }
+        },
+        "calibrated": {
+          "geodesic": {
+            "mean": 0.6330766951018676,
+            "median": 0.43709163475749463,
+            "p95": 1.494091893122264
+          }
+        }
+      }
+    },
+    "host": {
+      "roll_pitch_yaw_deg": [
+        0.15989653423050273,
+        1.5726811491953236,
+        -3.038411066894234
+      ],
+      "quaternion_xyzw": [
+        0.0017585836996969481,
+        0.01368197354024454,
+        -0.026528652073177495,
+        0.9995528708390545
+      ],
+      "dt_ms": -111.5,
+      "sender_imu_time_offset_ms": 111.5,
+      "at_grid_boundary": false,
+      "objective_deg2": 0.5647582141049754,
+      "fit_residual": {
+        "pairs": 410,
+        "identity": {
+          "geodesic": {
+            "mean": 0.7827194144308159,
+            "median": 0.6145204140215196,
+            "p95": 1.768636004018889
+          }
+        },
+        "calibrated": {
+          "geodesic": {
+            "mean": 0.7372388757131603,
+            "median": 0.5503374791570141,
+            "p95": 1.6964379026578509
+          }
+        }
+      }
+    }
+  },
+  "adjacent_frame_cross_check": {
+    "span_frames": 1,
+    "solution": {
+      "roll_pitch_yaw_deg": [
+        0.4061266495135165,
+        1.8767331411765202,
+        -3.419537880152635
+      ],
+      "quaternion_xyzw": [
+        0.004030690916956707,
+        0.016263729682857966,
+        -0.029890495664069094,
+        0.9994127290046346
+      ],
+      "dt_ms": -96.0,
+      "sender_imu_time_offset_ms": 96.0,
+      "at_grid_boundary": false,
+      "objective_deg2": 0.26486511369294474,
+      "fit_residual": {
+        "pairs": 348,
+        "identity": {
+          "geodesic": {
+            "mean": 0.4789304413266362,
+            "median": 0.361190372202273,
+            "p95": 1.178220480784979
+          }
+        },
+        "calibrated": {
+          "geodesic": {
+            "mean": 0.4465737605952525,
+            "median": 0.3321683762753421,
+            "p95": 1.0788857601942827
+          }
+        }
+      }
+    },
+    "rotation_distance_from_primary_deg": 0.3561863492165824
+  },
+  "bootstrap": {
+    "samples": 200,
+    "block_seconds": 1.0,
+    "nonempty_blocks": 49,
+    "sigma_dt_ms": 1.3995669646152007,
+    "sigma_roll_pitch_yaw_deg": [
+      0.5200822238535175,
+      0.36670374249193627,
+      0.6907721120318278
+    ],
+    "percentile_2_5_97_5": [
+      [
+        -98.0,
+        -92.4875
+      ],
+      [
+        -0.6937031773257225,
+        1.296228057815912
+      ],
+      [
+        1.1855773509762457,
+        2.63716779388422
+      ],
+      [
+        -4.301800689796989,
+        -1.6781066872552988
+      ]
+    ],
+    "boundary_count": 0,
+    "percentile_order": [
+      "dt_ms",
+      "roll_deg",
+      "pitch_deg",
+      "yaw_deg"
+    ],
+    "sender_offset_percentile_2_5_97_5_ms": [
+      92.4875,
+      98.0
+    ]
+  },
+  "cross_validation": {
+    "first_60pct_to_last_40pct": {
+      "fit_window_s": [
+        0.0,
+        36.0
+      ],
+      "validation_window_s": [
+        36.0,
+        60.0
+      ],
+      "guard_s_at_each_fold_edge": 0.15,
+      "solution": {
+        "roll_pitch_yaw_deg": [
+          0.31289391163767105,
+          2.1994519185710946,
+          -4.4857620670827725
+        ],
+        "quaternion_xyzw": [
+          0.0034790313659714685,
+          0.019071044828450158,
+          -0.03918067296815739,
+          0.9990440763328053
+        ],
+        "dt_ms": -97.5,
+        "sender_imu_time_offset_ms": 97.5,
+        "at_grid_boundary": false,
+        "objective_deg2": 0.37522470840068467,
+        "fit_residual": {
+          "pairs": 230,
+          "identity": {
+            "geodesic": {
+              "mean": 0.6092105347354436,
+              "median": 0.4455217114415927,
+              "p95": 1.3988886851866142
+            }
+          },
+          "calibrated": {
+            "geodesic": {
+              "mean": 0.556541881789346,
+              "median": 0.3758664306332847,
+              "p95": 1.396816610768411
+            }
+          }
+        }
+      },
+      "validation": {
+        "pairs": 177,
+        "identity": {
+          "geodesic": {
+            "mean": 0.8075948851754645,
+            "median": 0.6160192840942595,
+            "p95": 1.8029244099751354
+          },
+          "roll": {
+            "mean": 0.3544927659222127,
+            "median": 0.19620618223800368,
+            "p95": 1.1377401326107917
+          },
+          "pitch": {
+            "mean": 0.5553716009948487,
+            "median": 0.4163471812455178,
+            "p95": 1.396781598202395
+          },
+          "yaw": {
+            "mean": 0.2912204330828892,
+            "median": 0.23122322937198764,
+            "p95": 0.6315738443468146
+          }
+        },
+        "calibrated": {
+          "geodesic": {
+            "mean": 0.7585452840360601,
+            "median": 0.5340982336024936,
+            "p95": 1.737693973280505
+          },
+          "roll": {
+            "mean": 0.3953422071805788,
+            "median": 0.22367800338246888,
+            "p95": 1.2463865253252797
+          },
+          "pitch": {
+            "mean": 0.5099437440627939,
+            "median": 0.36178812018483664,
+            "p95": 1.3690359438859723
+          },
+          "yaw": {
+            "mean": 0.22985185811211115,
+            "median": 0.13871083934001419,
+            "p95": 0.6183049486992567
+          }
+        }
+      },
+      "fixed_sender_95ms_solution": {
+        "roll_pitch_yaw_deg": [
+          0.3018785772428379,
+          2.142606444460399,
+          -4.486817551753245
+        ],
+        "quaternion_xyzw": [
+          0.0033637816925404947,
+          0.018579179483393195,
+          -0.03918710385787233,
+          0.9990534870334427
+        ],
+        "dt_ms": -95.0,
+        "sender_imu_time_offset_ms": 95.0,
+        "at_grid_boundary": false,
+        "objective_deg2": 0.3764101839420519,
+        "fit_residual": {
+          "pairs": 230,
+          "identity": {
+            "geodesic": {
+              "mean": 0.6098138222922836,
+              "median": 0.4405122287132068,
+              "p95": 1.4557810436836034
+            }
+          },
+          "calibrated": {
+            "geodesic": {
+              "mean": 0.5577864790890664,
+              "median": 0.3833701404801026,
+              "p95": 1.4056323061150318
+            }
+          }
+        }
+      },
+      "fixed_sender_95ms_validation": {
+        "pairs": 177,
+        "identity": {
+          "geodesic": {
+            "mean": 0.8005963964576742,
+            "median": 0.5959701876925454,
+            "p95": 1.8187647069143538
+          }
+        },
+        "calibrated": {
+          "geodesic": {
+            "mean": 0.7554215848920907,
+            "median": 0.5408877096380652,
+            "p95": 1.708844178476283
+          }
+        }
+      }
+    },
+    "single_axis_to_figure_eight": {
+      "fit_window_s": [
+        6.0,
+        42.0
+      ],
+      "validation_window_s": [
+        42.0,
+        54.0
+      ],
+      "guard_s_at_each_fold_edge": 0.15,
+      "solution": {
+        "roll_pitch_yaw_deg": [
+          0.2657685330994297,
+          2.3400107118166447,
+          -3.793062871958364
+        ],
+        "quaternion_xyzw": [
+          0.002993271377181267,
+          0.02033104721243844,
+          -0.03313501605875773,
+          0.9992395906670702
+        ],
+        "dt_ms": -97.0,
+        "sender_imu_time_offset_ms": 97.0,
+        "at_grid_boundary": false,
+        "objective_deg2": 0.35218977355801834,
+        "fit_residual": {
+          "pairs": 287,
+          "identity": {
+            "geodesic": {
+              "mean": 0.6098488524194937,
+              "median": 0.46848074461290196,
+              "p95": 1.4081060361026307
+            }
+          },
+          "calibrated": {
+            "geodesic": {
+              "mean": 0.5370368044129771,
+              "median": 0.3813920759825208,
+              "p95": 1.2904560878205105
+            }
+          }
+        }
+      },
+      "validation": {
+        "pairs": 107,
+        "identity": {
+          "geodesic": {
+            "mean": 0.6774020982608895,
+            "median": 0.5594251380666395,
+            "p95": 1.4328437824596767
+          },
+          "roll": {
+            "mean": 0.25288508220627265,
+            "median": 0.1670583626105127,
+            "p95": 0.7354087672728251
+          },
+          "pitch": {
+            "mean": 0.49180759449523354,
+            "median": 0.3843658188071143,
+            "p95": 1.239813882452806
+          },
+          "yaw": {
+            "mean": 0.23830766678441215,
+            "median": 0.21121842393391863,
+            "p95": 0.5854057461107173
+          }
+        },
+        "calibrated": {
+          "geodesic": {
+            "mean": 0.6526459669101625,
+            "median": 0.5425796991804763,
+            "p95": 1.5105540860487565
+          },
+          "roll": {
+            "mean": 0.29721404149599734,
+            "median": 0.2102110985006587,
+            "p95": 0.7865897484961929
+          },
+          "pitch": {
+            "mean": 0.46613797533004725,
+            "median": 0.3711848819830714,
+            "p95": 1.2786473459794232
+          },
+          "yaw": {
+            "mean": 0.20593562944131658,
+            "median": 0.15267785631228684,
+            "p95": 0.5365451072596661
+          }
+        }
+      },
+      "fixed_sender_95ms_solution": {
+        "roll_pitch_yaw_deg": [
+          0.26340570797575463,
+          2.3138296976652,
+          -3.7782012453549245
+        ],
+        "quaternion_xyzw": [
+          0.0029625112500532846,
+          0.020103814851269216,
+          -0.03300463115325758,
+          0.9992485949341919
+        ],
+        "dt_ms": -95.0,
+        "sender_imu_time_offset_ms": 95.0,
+        "at_grid_boundary": false,
+        "objective_deg2": 0.35293267770938697,
+        "fit_residual": {
+          "pairs": 287,
+          "identity": {
+            "geodesic": {
+              "mean": 0.6097964740717343,
+              "median": 0.475103042486461,
+              "p95": 1.452690582030532
+            }
+          },
+          "calibrated": {
+            "geodesic": {
+              "mean": 0.5380311271562167,
+              "median": 0.3790446753560969,
+              "p95": 1.322014334265001
+            }
+          }
+        }
+      },
+      "fixed_sender_95ms_validation": {
+        "pairs": 107,
+        "identity": {
+          "geodesic": {
+            "mean": 0.6705234480200806,
+            "median": 0.5565433188763896,
+            "p95": 1.4217127491635981
+          }
+        },
+        "calibrated": {
+          "geodesic": {
+            "mean": 0.6494254267620513,
+            "median": 0.5255150976155586,
+            "p95": 1.490514607977366
+          }
+        }
+      }
+    }
+  },
+  "T_lidar_imu": [
+    -0.0315,
+    0.0,
+    0.055,
+    0.002778218353,
+    0.016049699646,
+    -0.027055135257,
+    0.999501229764
+  ],
+  "translation_source": "config/glim_cpu/config_sensors.json, existing bracket CAD value",
+  "replay_imu_time_offset_ms": 95.0,
+  "replay_glim_ros_imu_time_offset_s": 0.0
+}

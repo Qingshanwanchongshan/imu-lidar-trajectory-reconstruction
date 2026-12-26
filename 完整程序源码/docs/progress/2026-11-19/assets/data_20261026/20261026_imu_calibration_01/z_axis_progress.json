@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "status": "partial_z_axis_estimate_only",
+  "data_kind": "real_measurement",
+  "user_requested_stop_after": "-z",
+  "faces": {
+    "+z": {
+      "decoded_directory": "D:\\IIRE\\data\\20261026_imu_calibration_01\\z_pos_retry01_decoded",
+      "valid_full_frames": 3999,
+      "trim_start_s": 2,
+      "trim_end_s": 2,
+      "samples_retained": 3195,
+      "accel_mean_m_s2": [
+        0.028663205007824724,
+        -0.0991496848200313,
+        9.826602608450704
+      ],
+      "gyro_mean_rad_s": [
+        -9.90090268817556e-05,
+        -0.00020646768704580322,
+        -5.256189873791206e-05
+      ],
+      "accel_vector_sample_std_m_s2": 0.01076604926295941,
+      "gyro_vector_sample_std_rad_s": 0.0015522255217060702,
+      "raw_pose_tilt_deg": 0.6017605702277166
+    },
+    "-z": {
+      "decoded_directory": "D:\\IIRE\\data\\20261026_imu_calibration_01\\z_neg_decoded",
+      "valid_full_frames": 3997,
+      "trim_start_s": 2,
+      "trim_end_s": 2,
+      "samples_retained": 3188,
+      "accel_mean_m_s2": [
+        0.07287598996235885,
+        0.24693912892095357,
+        -9.769476786386448
+      ],
+      "gyro_mean_rad_s": [
+        -8.804688427537847e-05,
+        -0.0003792951337079789,
+        -0.00012137449381060793
+      ],
+      "accel_vector_sample_std_m_s2": 0.00950537943521853,
+      "gyro_vector_sample_std_rad_s": 0.0015206440448227063,
+      "raw_pose_tilt_deg": 1.5096431717023449
+    }
+  },
+  "z_axis_initial_estimate": {
+    "model": "az_measured = scale_z * fz + bias_z",
+    "gravity_reference_m_s2": 9.80665,
+    "bias_z_m_s2": 0.028562911032127936,
+    "scale_z": 0.9991219934859078,
+    "correction": "fz = (az_measured - bias_z) / scale_z"
+  },
+  "full_imu_calibration_completed": false,
+  "correction_applied": false,
+  "independent_validation_completed": false,
+  "remaining_faces": [
+    "+x",
+    "-x",
+    "+y",
+    "-y"
+  ],
+  "limitations": [
+    "Two-face Z estimate assumes the prescribed vertical orientations; measured tilts and fixture errors affect its accuracy.",
+    "No X/Y accelerometer bias or scale is estimated. No final gyroscope bias, gyroscope scale, temperature or cross-axis calibration is claimed.",
+    "Both Z face means are fitting data; no independent validation is performed yet.",
+    "Original bytes and repeated host receive timestamps are preserved. No sensor commands were sent."
+  ]
+}

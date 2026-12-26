@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "failures": [],
+  "synchronization_level": "host_receive_time_only",
+  "declared_common_host_clock_id": "LAPTOP-4PU6RKKI:QPC:ef4a4619c0a54ac1a7e08f2985c61322",
+  "hardware_sync_verified": false,
+  "device_clock_alignment_verified": false,
+  "sensor_sampling_times_estimated": false,
+  "max_imu_gap_ms_engineering_threshold": 20,
+  "imu": {
+    "samples": 34602,
+    "first_host_ns": 212068285688400,
+    "last_host_ns": 212241293078300,
+    "receive_coverage_s": 173.0073899,
+    "frame_count_rate_hz_over_receive_coverage": 199.99723722784168,
+    "distinct_receive_times": 34589,
+    "equal_receive_time_transitions": 13,
+    "positive_receive_intervals_ms": {
+      "count": 34588,
+      "mean": 5.0019483607031345,
+      "p95": 5.251,
+      "max": 15.7161
+    },
+    "device_timestamp_samples": 34602,
+    "sequence_increment_anomalies": 0,
+    "sequence_anomaly_examples": [],
+    "sequence_note": "H-30 uses 60000 to 1 rollover; XT-M60 uint16 frame ID uses 65535 to 0 rollover. Unexpected transitions may include resets and do not alone prove packet loss."
+  },
+  "lidar": {
+    "samples": 1680,
+    "first_host_ns": 212073191217800,
+    "last_host_ns": 212241238081400,
+    "receive_coverage_s": 168.0468636,
+    "frame_count_rate_hz_over_receive_coverage": 9.991260556915268,
+    "distinct_receive_times": 1680,
+    "equal_receive_time_transitions": 0,
+    "positive_receive_intervals_ms": {
+      "count": 1679,
+      "mean": 100.08747087552115,
+      "p95": 128.216,
+      "max": 159.0674
+    },
+    "device_timestamp_samples": 1680,
+    "sequence_increment_anomalies": 1,
+    "sequence_anomaly_examples": [
+      {
+        "frame_index": 1644,
+        "previous": 1812,
+        "current": 1814,
+        "expected": 1813
+      }
+    ],
+    "sequence_note": "H-30 uses 60000 to 1 rollover; XT-M60 uint16 frame ID uses 65535 to 0 rollover. Unexpected transitions may include resets and do not alone prove packet loss."
+  },
+  "imu_valid_six_axis_samples": 34602,
+  "imu_excluded_samples": 0,
+  "common_receive_coverage_start_ns": 212073191217800,
+  "common_receive_coverage_end_ns": 212241238081400,
+  "common_receive_coverage_s": 168.0468636,
+  "common_coverage_at_least_180_s": false,
+  "imu_gaps_intersecting_common_coverage_ms": {
+    "count": 33599,
+    "mean": 5.001585062055418,
+    "p95": 5.2511,
+    "max": 15.7161
+  },
+  "imu_common_gaps_above_threshold": 0,
+  "lidar_frames_matched": 1680,
+  "lidar_frames_unusable": 0,
+  "lidar_receive_time_alignment_coverage_ratio": 1.0,
+  "nearest_imu_absolute_receive_difference_ms": {
+    "count": 1680,
+    "mean": 1.2970414285714285,
+    "p95": 2.4363,
+    "max": 5.5064
+  },
+  "effective_motion_duration_s_verified": null,
+  "two_motion_modes_verified": false,
+  "limitations": [
+    "Timestamps are real host receive completions, not sensor sampling times. Transport, USB/network buffering and scheduling latency remain.",
+    "Duplicate receive timestamps are preserved. Group index boundaries refer to original IMU frame indexes; invalid six-axis rows within that span remain excluded.",
+    "Nearest ties choose the earlier receive-time group. Signed difference is IMU receive time minus recorded lidar host timestamp. Consult capture metadata for the exact receive/callback reference point.",
+    "Intervals include valid IMU samples in (previous lidar receive time, current lidar receive time]. The first frame has no preceding interval.",
+    "Nearest-group fields on unusable rows are diagnostic evidence only; no interpolation, extrapolation, gap bridging or device-clock mapping is performed.",
+    "A 20 ms default gap is an engineering check, not a hardware accuracy claim. Observed receive rate is not a verified sensor sampling frequency.",
+    "Common coverage does not establish effective motion duration, motion modes, rigid integration, or completion of the whole course Step 3."
+  ],
+  "inputs": {
+    "imu": "D:\\资料\\作业\\智能机器人\\26-27-intelligent-interactive-robot-trajectory-reconstruction\\data\\20261116_212748_sync_e46b58f7\\imu\\decoded.csv",
+    "lidar": "D:\\资料\\作业\\智能机器人\\26-27-intelligent-interactive-robot-trajectory-reconstruction\\data\\20261116_212748_sync_e46b58f7\\lidar_index.csv"
+  }
+}

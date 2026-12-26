@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "purpose": "Freeze initial relative-scale fit before independent holdout acquisition",
+  "status": "initial_fit_frozen_no_holdout_yet",
+  "fit_file": "calibration/relative_fit_1to2m_initial.json",
+  "fit_sha256": "84d9fb630e70dad9f5f0506af672d991ed59a706c39cdd21a0951d2fb90dc489",
+  "fitting_input_file": "calibration/relative_range.csv",
+  "fitting_input_sha256": "0c0b94e215a38cc452f7db1099e2d7aa7561e4064af0f6565b4f86e70fc0304a",
+  "fitting_rows": 297,
+  "fitting_body_reference_distances_m": [
+    1.0,
+    1.5,
+    2.0
+  ],
+  "fitting_displacements_m": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "holdout_capture_or_evaluation_performed": false,
+  "note": "Records parameter/input hashes only. No claim that sensor accuracy is validated; no absolute bias inferred from baseline intercept."
+}

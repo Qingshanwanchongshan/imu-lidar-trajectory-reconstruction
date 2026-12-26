@@ -1,0 +1,7 @@
+# Python 3.12; versions used by the real-data offline trial.
+numpy==2.5.4
+scipy==1.18.1
+matplotlib==3.11.2
+plotly==7.1.0
+rosbags==0.11.9
+small-gicp==1.0.1

@@ -1,0 +1,9 @@
+# Preserve exported experiment files byte for byte.
+* -text whitespace=cr-at-eol
+*.ply binary
+
+# The original GB18030 exports include trailing spaces.
+imu-only/*.csv whitespace=cr-at-eol,-blank-at-eol
+
+# Offline trajectory HTML includes an embedded JavaScript bundle.
+20261116-bridge-replay/*/figures/trajectory.html -diff

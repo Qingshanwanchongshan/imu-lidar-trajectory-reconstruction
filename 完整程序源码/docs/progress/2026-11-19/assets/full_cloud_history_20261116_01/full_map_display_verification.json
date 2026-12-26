@@ -1,0 +1,12 @@
+{
+  "snapshots_checked": 218,
+  "initial_map_points": 4521,
+  "final_map_points": 327079,
+  "monotonic_counts": true,
+  "all_snapshot_binary_sizes_and_finiteness_valid": true,
+  "timeline_pose_prefixes_match_cloud_frames": true,
+  "initial_region_points_within_same_voxel_diagonal_of_final_map": 4521,
+  "initial_region_max_nearest_distance_m": 0.10219173052644064,
+  "ply_matches_final_map": true,
+  "position_accuracy_verified": false
+}

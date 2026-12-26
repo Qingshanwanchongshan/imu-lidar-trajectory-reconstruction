@@ -1,0 +1,36 @@
+# Local caches, intermediate artifacts, and fusion/visualization outputs
+/tmp/*
+!/tmp/.gitkeep
+/results/*
+!/results/.gitkeep
+!/results/samples/
+/results/samples/*
+!/results/samples/.gitkeep
+/xtlog/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Downloaded vendor runtime; restore using vendor/xtsdk_py/sources.json
+/vendor/xtsdk_py/lib/
+
+# Vendor GUI binaries stay local; preserve device configuration
+/XT-Toffuture-V2.11.6/**
+!/XT-Toffuture-V2.11.6/**/
+!/XT-Toffuture-V2.11.6/**/*.ini
+!/XT-Toffuture-V2.11.6/**/*.xtcfg
+
+# All measurements, samples, and historical data stay local (keep only directory placeholders)
+/data/*
+!/data/.gitkeep
+!/data/history/
+/data/history/*
+!/data/history/.gitkeep
+!/data/samples/
+/data/samples/*
+!/data/samples/.gitkeep

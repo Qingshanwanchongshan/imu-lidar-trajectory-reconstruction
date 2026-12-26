@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "analysis": "two-position-descriptive-comparison",
+  "status": "provisional_two_positions_only",
+  "runs": [
+    {
+      "run_id": "range_100cm_01",
+      "body_reference_m": 1.0,
+      "normal_distance_mean_m": 1.1141257734945755
+    },
+    {
+      "run_id": "range_200cm_01",
+      "body_reference_m": 2.0,
+      "normal_distance_mean_m": 2.1993592336499597
+    }
+  ],
+  "body_reference_change_m": 1.0,
+  "measured_normal_distance_change_m": 1.0852334601553841,
+  "change_difference_m": 0.08523346015538413,
+  "observed_change_ratio": 1.0852334601553841,
+  "apparent_normal_change_deg": 4.1340487693586585,
+  "limitations": [
+    "Only two measured positions; no accepted correction, nonlinearity test or independent validation.",
+    "Body references are user supplied; optical origin and reference uncertainty remain unknown.",
+    "Apparent normals differ and enabled filters create correlated output."
+  ],
+  "independent_quality_review": {
+    "second_run_middle_roi_half_open": [
+      70,
+      25,
+      90,
+      35
+    ],
+    "second_run_middle_roi_mean_m_approx": 2.205826474,
+    "second_run_middle_minus_main_roi_m_approx": 0.00646724035,
+    "second_run_lag_one_correlation_approx": 0.8109,
+    "second_run_fraction_absolute_plane_residual_over_15mm_approx": 0.0511,
+    "second_run_independent_ols_normal_distance_mean_m_approx": 2.1993951594,
+    "note": "Read-only independent analysis, descriptive diagnostics only; residual threshold is not an acceptance criterion."
+  }
+}

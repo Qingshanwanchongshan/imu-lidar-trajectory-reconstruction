@@ -1,0 +1,59 @@
+{
+  "status": "provisional_initialization_not_independent_calibration",
+  "R_lidar_imu": [
+    [
+      -0.03472079007529637,
+      -0.004722411997747805,
+      -0.999385894217779
+    ],
+    [
+      -0.0019514851694444916,
+      -0.9999866091023306,
+      0.004793049306608981
+    ],
+    [
+      -0.9993951462970891,
+      0.0021167052099131498,
+      0.034711109415772136
+    ]
+  ],
+  "quaternion_xyzw": [
+    -0.6947220144797597,
+    0.002401643041422058,
+    0.7192736802833467,
+    0.0009630989233513142
+  ],
+  "imu_query_offset_from_lidar_host_s": -0.12250000000000001,
+  "glim_imu_timestamp_offset_s": 0.12250000000000001,
+  "train_pairs": 1313,
+  "holdout_pairs": 858,
+  "train_median_angular_residual_rad_s": 0.05248339177132063,
+  "holdout_median_angular_residual_rad_s": 0.17008206487959,
+  "holdout_axis_correlation": [
+    0.852635777587206,
+    0.9652594157754558,
+    0.7880156422198741
+  ],
+  "cross_covariance_singular_values": [
+    0.049020255423609695,
+    0.025523164756381687,
+    0.011872961001837646
+  ],
+  "gyro_bias_imu_rad_s": [
+    -0.00030687386957605275,
+    0.0003176269556953965,
+    3.4852097555767105e-05
+  ],
+  "extrinsic_translation_m": [
+    0,
+    0,
+    0
+  ],
+  "extrinsic_translation_status": "unmeasured_zero_for_trial",
+  "limitations": [
+    "Constant receive-time lag model only; not hardware synchronization.",
+    "Rotation fitted on first 60% of this same run, with later pairs used as consistency check.",
+    "Point-cloud odometry errors can bias this estimate.",
+    "No verified six-face calibration applied."
+  ]
+}

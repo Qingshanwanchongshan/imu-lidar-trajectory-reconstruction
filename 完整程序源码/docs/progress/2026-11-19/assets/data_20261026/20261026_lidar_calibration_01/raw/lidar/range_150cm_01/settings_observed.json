@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "source": "Current 1.5 m UI and Filters re-observed by root; listed acquisition and filter settings match previous runs.",
+  "model": "XT-M60",
+  "serial_number": "XTM60B20250324000287",
+  "firmware": "XTFW-RT-V2.34.2",
+  "image_type": "PointCloud+Amp",
+  "hdr_mode": "Temporal",
+  "exposure_us": [
+    1600,
+    200,
+    30,
+    1600,
+    200
+  ],
+  "modulation_frequency_display_mhz": [
+    12,
+    12,
+    12,
+    3,
+    3
+  ],
+  "min_amplitude_lsb": 70,
+  "min_show_distance_cm": 0,
+  "max_show_distance_cm": 5000,
+  "max_fps_setting": 10,
+  "filters": {
+    "median": {
+      "enabled": true,
+      "size": 3
+    },
+    "kalman": {
+      "enabled": true,
+      "factor": 0.3,
+      "threshold_mm": 300
+    },
+    "edge": {
+      "enabled": true,
+      "threshold_mm": 90
+    },
+    "dust": {
+      "enabled": true,
+      "threshold_mm": 9000,
+      "frames": 2,
+      "type_display": "多帧相近"
+    },
+    "reflectivity": {
+      "enabled": true,
+      "threshold_min_display_percent": 0.5,
+      "threshold_max_display_percent": 0.5,
+      "cut_max_display": 0
+    }
+  },
+  "point_cloud_render_type": "Reflectivity",
+  "point_cloud_reflectivity_render_max": 100,
+  "point_cloud_reflectivity_render_auto_checked": false,
+  "temperature_display_c_around_record_start": [
+    42.56,
+    36.9
+  ],
+  "temperature_display_c_after_record_end": [
+    43.47,
+    39.3
+  ],
+  "calibration_note": "This is a processed-output experiment with these settings. Software UI readback does not prove that every raw Xbin field or converted PCD used every listed filter. No persistent device calibration/settings were written in this capture.",
+  "comparison_with_first_run": "Same listed settings; temperature and physical pose may differ."
+}

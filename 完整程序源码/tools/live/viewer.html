@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0c1119">
+  <title>室内定位与轨迹重构</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></symbol>
+  <symbol id="track" viewBox="0 0 24 24"><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="6" r="2.5"/><path d="M7.5 18H17a3 3 0 0 0 0-6H7a3 3 0 0 1 0-6h9.5"/></symbol>
+  <symbol id="chart" viewBox="0 0 24 24"><path d="M3 3v17h18M6 14l5-6 4 4 6-8"/></symbol>
+  <symbol id="locate" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3"/></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+  <symbol id="fit" viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6M4 4l6 6m10 4v6h-6m6 0-6-6"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4q0-2 2-1l13 8q1.5 1 0 2L8 21q-2 1-2-1z"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></symbol>
+  <symbol id="latest" viewBox="0 0 24 24"><path d="M5 5v14l10-7zM19 5v14"/></symbol>
+  <symbol id="info-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.4"/></symbol>
+  <symbol id="activity" viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 18 3-9h5"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+</svg>
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 36 36" fill="none" aria-hidden="true">
+      <path d="M18 2 33 10.5V26L18 34 3 26V10.5Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="m3 11 15 8 15-8M18 19v15" stroke="currentColor" stroke-width="2"/>
+      <path d="m3 18 8 4 7-10 8 3.5" stroke="#effffc" stroke-width="2" stroke-linejoin="round"/>
+      <circle cx="18" cy="12" r="3" fill="#effffc"/>
+    </svg>
+    <h1>室内定位与轨迹重构</h1>
+  </div>
+  <span id="mode">等待连接</span>
+  <span id="state" role="status">正在启动</span>
+  <div class="actions">
+    <button id="details" title="运行信息与操作说明" aria-label="运行信息与操作说明"><svg><use href="#info-icon"/></svg><span>运行信息</span></button>
+    <a class="primary" href="online_trajectory.csv" download aria-label="导出轨迹 CSV" title="导出在线轨迹 CSV"><svg><use href="#download"/></svg>导出轨迹</a>
+  </div>
+</header>
+<p id="error" role="alert"></p>
+<main>
+  <section class="workspace" id="workspace">
+    <div class="toolbar">
+      <h2><svg><use href="#cube"/></svg>三维点云</h2>
+      <span id="cloud-count"></span>
+      <div class="switch">
+        <button id="iso-cloud" aria-pressed="true">透视</button>
+        <button id="top-cloud" aria-pressed="false">俯视</button>
+      </div>
+      <button class="icon" id="fit-cloud" aria-label="适应视野" title="适应视野"><svg><use href="#fit"/></svg></button>
+      <button class="icon" id="fullscreen" aria-label="全屏显示" title="全屏显示"><svg><use href="#expand"/></svg></button>
+    </div>
+    <div class="scene">
+      <canvas id="cloud" aria-label="三维点云与轨迹，可拖动旋转、滚轮缩放" tabindex="0"></canvas>
+      <div class="layers">
+        <label><input type="checkbox" id="show-map" checked><i class="spectrum"></i><span id="map-mode-label">累计点云</span></label>
+        <label><input type="checkbox" id="show-current" checked><i class="cyan"></i>当前帧</label>
+        <label><input type="checkbox" id="show-path" checked><i class="orange"></i>轨迹</label>
+      </div>
+      <div class="zoom">
+        <button id="zoom-in" aria-label="放大" title="放大">+</button>
+        <button id="zoom-out" aria-label="缩小" title="缩小">−</button>
+      </div>
+      <canvas id="axes" width="160" height="160" aria-hidden="true"></canvas>
+      <div class="scale" title="相对高度着色（米）"><span id="z-low">低</span><i class="spectrum"></i><span id="z-high">高</span></div>
+      <div id="cloud-info" role="status">正在等待点云数据…</div>
+    </div>
+    <div class="options">
+      <label>点大小 <input type="range" id="point-size" min="1" max="5" value="2" aria-label="点大小"></label>
+      <span id="frame-info"></span>
+      <span class="hint">拖动旋转　·　滚轮缩放　·　Shift + 拖动平移</span>
+    </div>
+    <div class="timeline">
+      <button id="time-play" class="primary" aria-label="播放" title="播放" disabled><svg><use href="#play"/></svg></button>
+      <span id="time-label">--:--.-</span>
+      <input type="range" id="timeline" aria-label="时间轴" min="0" max="0" value="0" step="1" disabled>
+      <span id="time-total">--:--.-</span>
+      <button id="time-latest" aria-label="跟随最新" title="跟随最新"><svg><use href="#latest"/></svg><span id="time-mode">跟随最新</span></button>
+    </div>
+  </section>
+  <aside>
+    <section class="position">
+      <h2><svg><use href="#locate"/></svg>当前位置<span>米</span></h2>
+      <div id="position" aria-label="相对起点的坐标">
+        <div><b>X</b><output id="pos-x">—</output></div>
+        <div><b>Y</b><output id="pos-y">—</output></div>
+        <div><b>Z</b><output id="pos-z">—</output></div>
+      </div>
+    </section>
+    <section class="plot">
+      <h2><svg><use href="#track"/></svg>水平轨迹<span>X / Y · 米</span></h2>
+      <canvas id="xy" aria-label="相对起点的水平轨迹"></canvas>
+      <div class="legend"><span><i class="start"></i>起点</span><span><i class="line"></i>轨迹</span><span><i class="end"></i>当前位置</span></div>
+    </section>
+    <section class="plot">
+      <h2><svg><use href="#chart"/></svg>相对高度<span id="height-unit">米</span></h2>
+      <canvas id="height" aria-label="相对高度随时间变化"></canvas>
+    </section>
+  </aside>
+</main>
+<footer>
+  <svg><use href="#activity"/></svg>
+  <div>点云帧数<strong id="points">—</strong></div>
+  <div>IMU 样本<strong id="imu">—</strong></div>
+  <div>输出位姿<strong id="count">—</strong></div>
+  <div>输出频率<strong id="hz">—</strong></div>
+  <div title="从接收点云到输出位姿的第 95 百分位耗时">解算耗时 P95<strong id="latency">—</strong></div>
+</footer>
+<dialog id="about" aria-labelledby="about-title">
+  <form method="dialog"><button class="icon" aria-label="关闭"><svg><use href="#close"/></svg></button></form>
+  <h2 id="about-title">运行信息</h2>
+  <p id="timeline-info">等待历史快照</p>
+  <p id="map-policy">点云按相对高度着色，原始数据保留。</p>
+  <p>拖动旋转，滚轮或双指缩放，按住 Shift 拖动或右键拖动平移。拖动时间轴可同步查看当时的点云、轨迹和位置，后台采集不受影响。</p>
+  <p>坐标以首个有效位姿为原点。页面与导出的 CSV 均为在线轨迹，最终全局优化结果可能不同。底栏统计整个会话，耗时从接收点云算到输出位姿，不含传感器曝光和传输。</p>
+  <a id="summary" href="summary.json" download><svg><use href="#download"/></svg>下载运行统计</a>
+</dialog>
+<script src="timeline_state.js"></script>
+<script src="viewer.js"></script>
+<script src="cloud_viewer.js"></script>
+<script src="timeline_viewer.js"></script>
+</body>
+</html>

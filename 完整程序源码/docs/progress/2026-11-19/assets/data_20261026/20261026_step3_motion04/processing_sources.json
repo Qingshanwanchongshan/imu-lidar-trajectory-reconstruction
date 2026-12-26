@@ -1,0 +1,33 @@
+{
+  "purpose": "Final delivered software versions; documentation/postprocessing edits after capture may be included",
+  "files": [
+    {
+      "path": "tools/capture_sync.py",
+      "sha256": "5fcf800462413b07be46bd85b5d1d0a4372e8f75e81cfd49eab700463a2146ae"
+    },
+    {
+      "path": "tools/imu_receiver.py",
+      "sha256": "adad24f1b752f272929d0fec360faf8852159f09c5ccfcb0fc183caa2fd4bcbc"
+    },
+    {
+      "path": "tools/xt_m60.py",
+      "sha256": "2fe6125a8115a999651945c7fb1922c1eb4654622fc74238bfb40586e2b70fe9"
+    },
+    {
+      "path": "tools/align_sensors.py",
+      "sha256": "eb5ff7e647b9772d9c8a274040f2afec4556d62dc21795e0585e17c84c4cd8db"
+    },
+    {
+      "path": "tools/decode_h30.py",
+      "sha256": "933487fd7e67333f8693a2b1c9ef7ff3e2f8f666f284b45c53e6edbb3890598d"
+    },
+    {
+      "path": "tools/verify_sync_capture.py",
+      "sha256": "6b90363dab2a1c4ae93a335e807474700c1f5f2da338ca368472e35a7b448792"
+    },
+    {
+      "path": "vendor/xtsdk_py/sources.json",
+      "sha256": "e8907d95bd78b225d45020a255004acf1530808be24f226285ede2db2f02c00d"
+    }
+  ]
+}

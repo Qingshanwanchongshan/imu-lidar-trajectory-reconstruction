@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "session_id": "20261026_lidar_calibration_01",
+  "date_local": "2026-10-26",
+  "timezone": "Asia/Shanghai",
+  "status": "three_fit_positions_captured_awaiting_holdout",
+  "data_kind": "real_measurement_with_diagnostic",
+  "operator_reported": {
+    "imu_and_lidar_rigidly_attached": false,
+    "reference_tool": "tape measure; smallest division 1 mm; accuracy not established",
+    "previous_reference_tool": "15 cm wooden ruler",
+    "ruler_max_length_m": 0.15,
+    "ruler_smallest_division_m": null,
+    "ruler_accuracy_m": null,
+    "target": "flat wall",
+    "target_distance_m": null,
+    "wall_to_body_reference_distance_m_user_reported": 1.5,
+    "target_setup_ready": true,
+    "tape_smallest_division_m": 0.001,
+    "distance_note": "Due to space limits, operator selected 1.5 m instead of 3 m and reports actual 1500 mm at the same agreed body datum."
+  },
+  "lidar_observed": {
+    "model": "XT-M60",
+    "serial_number": "XTM60B20250324000287",
+    "firmware": "XTFW-RT-V2.34.2",
+    "application_version": "Toffuture GUI V2.11.6",
+    "ip": "192.168.0.101",
+    "state": "Connected-Idle after vendor playback/conversion",
+    "frame_rate_display_hz": 10,
+    "image_type": "PointCloud+Amp",
+    "hdr_mode": "Temporal",
+    "exposure_us": [
+      1600,
+      200,
+      30,
+      1600,
+      200
+    ],
+    "modulation_frequency_display_mhz": [
+      12,
+      12,
+      12,
+      3,
+      3
+    ],
+    "minimum_amplitude_lsb": 70,
+    "minimum_show_distance_cm": 0,
+    "maximum_show_distance_cm": 5000,
+    "temperature_display_c_at_diagnostic_export": [
+      33.9,
+      31.8
+    ],
+    "output_coordinate_frame_verified": null,
+    "pcd_xyz_unit_verified": "m; vendor Pixel Info 1123 mm matches PCD norm 1.1229999492 at u79,v28",
+    "filters_current_ui_verified": "raw/lidar/range_100cm_01/settings_observed.json",
+    "note": "Values observed in the current UI; gui.ini on disk may contain older settings. Temperature is a momentary display, not an accuracy validation."
+  },
+  "relative_range_plan": {
+    "status": "three_fit_positions_captured_awaiting_holdout",
+    "positive_displacement_definition": "move lidar away from wall along the wall normal, preserving orientation",
+    "proposed_fit_displacements_m": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "proposed_holdout_displacements_m": [
+      0.0,
+      0.25,
+      0.75
+    ],
+    "proposed_fit_wall_to_body_reference_distances_m": [
+      1.0,
+      1.5,
+      2.0
+    ],
+    "proposed_holdout_wall_to_body_reference_distances_m": [
+      1.0,
+      1.25,
+      1.75
+    ],
+    "proposed_frames_per_position": 100,
+    "reference_body_edge": "same front-housing mark, operator reconfirmed",
+    "wall_normal_alignment_evidence": "operator reports nearly straight tape; perpendicular alignment not quantitatively measured",
+    "roi_pixels_half_open": [
+      60,
+      20,
+      100,
+      40
+    ],
+    "input_csv": "calibration/relative_range.csv",
+    "result_json": "calibration/relative_fit_1to2m_initial.json",
+    "absolute_bias_identifiable": false,
+    "note": "Measured positions are registered individually. Remaining planned positions are not measurements. Use distance differences until optical origin is established.",
+    "next_requested_body_reference_distance_m": 1.25,
+    "scope_note": "Changed before 1.5 m capture due to operator-reported space limitation. Body-reference range limited to 1..2 m; 1.5 m is now a fitting position, not holdout. Reserve new independent 1.25/1.75 m captures with a fresh zero baseline.",
+    "fit_result_status": "relative_scale_fit_only; independent holdout not captured/evaluated yet",
+    "fit_acceptance_status": "not_accepted_pending_independent_validation_and_quality_review",
+    "initial_fit_freeze_record": "calibration/relative_fit_1to2m_initial.freeze.json",
+    "initial_fit_sha256": "84d9fb630e70dad9f5f0506af672d991ed59a706c39cdd21a0951d2fb90dc489",
+    "initial_fit_input_sha256": "0c0b94e215a38cc452f7db1099e2d7aa7561e4064af0f6565b4f86e70fc0304a"
+  },
+  "diagnostic_only": [
+    {
+      "original_file": "C:/xt-pcds/20261026-19-30-45_Binary.pcd",
+      "retained_copy": "raw/lidar/diagnostic_unpositioned_20261026-19-30-45_Binary.pcd",
+      "sha256": "7fb30c79153a09eabc0cc97a1245fd4dbba754f385b9cacd691877db9fccf5cc",
+      "purpose": "check real PCD format and invalid returns before target setup",
+      "format": "PCD v0.7 binary little-endian x,y,z,intensity float32",
+      "width": 160,
+      "height": 60,
+      "point_count": 9600,
+      "finite_nonzero_xyz_count": 2147,
+      "central_5x5_roi_half_open": [
+        78,
+        28,
+        83,
+        33
+      ],
+      "central_5x5_finite_xyz_count": 0,
+      "included_in_calibration": false,
+      "exclusion_reason": "Target pose and reference distance unknown; central 5x5 points are all NaN."
+    }
+  ],
+  "extrinsics": {
+    "status": "awaiting_rigid_mount",
+    "convention": "p_I = R_IL * p_L + t_IL",
+    "R_IL": null,
+    "t_IL_m": null,
+    "mounting_evidence": null,
+    "axis_mapping_evidence": null,
+    "independent_validation": null,
+    "note": "Detached sensors do not define a fixed extrinsic transform. Do not use Camera-to-Car axis conversion as a measured IMU extrinsic."
+  },
+  "completed": {
+    "relative_range_calibration": false,
+    "absolute_range_calibration": false,
+    "independent_validation": false,
+    "imu_lidar_extrinsic_calibration": false
+  },
+  "captured_runs": [
+    {
+      "run_id": "range_100cm_01",
+      "capture_record": "raw/lidar/range_100cm_01/capture.json",
+      "body_reference_distance_m_user_reported": 1.0,
+      "raw_frames": 99,
+      "converted_frames": 99,
+      "reference_status": "operator_reconfirmed_body_datum",
+      "plane_report": "calibration/range_100cm_01_plane.json",
+      "staged_observations": "calibration/range_100cm_01_observations.csv",
+      "admitted_to_fit_csv": true
+    },
+    {
+      "run_id": "range_200cm_01",
+      "capture_record": "raw\\lidar\\range_200cm_01\\capture.json",
+      "body_reference_distance_m_user_reported": 2.0,
+      "raw_frames": 99,
+      "converted_frames": 99,
+      "reference_status": "operator_declared_same_body_datum",
+      "plane_report": "calibration\\range_200cm_01_plane.json",
+      "staged_observations": "calibration/range_200cm_01_observations.csv",
+      "admitted_to_fit_csv": true
+    },
+    {
+      "run_id": "range_150cm_01",
+      "capture_record": "raw/lidar/range_150cm_01/capture.json",
+      "body_reference_distance_m_user_reported": 1.5,
+      "raw_frames": 99,
+      "converted_frames": 99,
+      "reference_status": "operator_declared_same_body_datum",
+      "plane_report": "calibration/range_150cm_01_plane.json",
+      "staged_observations": "calibration/range_150cm_01_observations.csv",
+      "admitted_to_fit_csv": true
+    }
+  ]
+}

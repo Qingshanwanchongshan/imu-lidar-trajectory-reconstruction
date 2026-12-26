@@ -1,0 +1,32 @@
+{
+  "poses": 2170,
+  "duration_s": 216.9083975,
+  "path_length_m": 80.39930288078044,
+  "displacement_m": 4.015819375194681,
+  "label": "GLIM fusion trial - provisional calibration",
+  "input_sha256": "08d9c39b547aee33307d2cef9e8bbbf6b65be60c47b4f33ba749614708ab6864",
+  "source_run": "D:\\资料\\作业\\智能机器人\\20261026_step3_motion04\\20261026_step3_motion04",
+  "native_dump": "D:\\资料\\作业\\智能机器人\\tmp\\offline_glim\\experiment\\glim_full_v1",
+  "input_lidar_frames": 2201,
+  "input_imu_frames": 45305,
+  "output_poses": 2170,
+  "first_source_frame_index": 31,
+  "last_source_frame_index": 2200,
+  "pose_source_associations_verified": true,
+  "xyz_span_m": [
+    3.9364470000000003,
+    7.878452,
+    3.137986
+  ],
+  "height_start_to_end_change_m": -2.934758,
+  "height_peak_to_peak_m": 3.137986,
+  "global_vs_odometry_position_difference_max_m": 0.008540927115951691,
+  "map_preview_points": 515124,
+  "map_source_frame_stride": 5,
+  "map_voxel_size_m": 0.05,
+  "map_dynamic_object_removal_performed": false,
+  "imu_prediction_quality_warning_count": 12,
+  "ground_truth_available": false,
+  "absolute_position_accuracy_evaluated": false,
+  "interpretation": "Pipeline ran on actual data. This is a provisional trajectory; large vertical variation and IMU-prediction warnings require calibration/time-model review."
+}

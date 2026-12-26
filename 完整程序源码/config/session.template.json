@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "session_id": null,
+  "date_local": null,
+  "timezone": "Asia/Shanghai",
+  "data_kind": "real_measurement",
+  "stage": "not_recorded",
+  "hardware": {
+    "imu_model_user_reported": "H-30",
+    "imu_manufacturer": null,
+    "imu_serial_number": null,
+    "imu_protocol_reference": null,
+    "imu_interface": null,
+    "imu_port": null,
+    "imu_baud_rate": null,
+    "imu_output_rate_hz_measured": null,
+    "imu_acceleration_raw_unit": null,
+    "imu_angular_velocity_raw_unit": null,
+    "lidar_model": "XT-M60",
+    "lidar_serial_number_current_session": null,
+    "lidar_firmware_current_session": null,
+    "lidar_interface": null,
+    "lidar_ip_actual": null,
+    "lidar_frame_rate_hz_measured": null,
+    "processor": "Xiaomi 2024 G Pro Windows laptop (user reported)",
+    "single_box_rigid_integration_verified": false,
+    "embedded_processor_requirement_met": false
+  },
+  "coordinates": {
+    "imu_axis_definition": null,
+    "lidar_output_frame": null,
+    "extrinsic_convention": "p_I = R_IL * p_L + t_IL",
+    "R_IL": null,
+    "t_IL_m": null,
+    "extrinsic_method": null,
+    "extrinsic_validation": null
+  },
+  "timing": {
+    "host_clock_id": null,
+    "host_clock_api": null,
+    "timestamp_reference_point": null,
+    "synchronization_level": "unverified",
+    "device_timestamp_unit_imu": null,
+    "device_timestamp_unit_lidar": null,
+    "device_clock_alignment_method": null,
+    "hardware_sync_verified": false,
+    "estimated_time_offset_s": null,
+    "estimated_clock_drift": null,
+    "time_alignment_validation": null
+  },
+  "recording": {
+    "imu_raw_path": null,
+    "lidar_raw_path": null,
+    "imu_index_path": null,
+    "lidar_index_path": null,
+    "lidar_frame_time_reference": null,
+    "lidar_filters_and_exposure": null,
+    "motion_segments": [],
+    "motion_segment_format": "Each segment: start_host_ns, end_host_ns, mode, evidence; count only effective motion, exclude warmup and static periods",
+    "effective_motion_duration_s_verified": null,
+    "two_motion_modes_verified": false
+  },
+  "calibration": {
+    "imu_six_face_input": null,
+    "imu_calibration_result": null,
+    "gyro_scale_reference_and_result": null,
+    "lidar_range_input": null,
+    "lidar_range_result": null,
+    "independent_validation_data": null
+  },
+  "evidence": [],
+  "notes": "Template only. Fill from actual measurements; null means unknown, false means not verified. No measured result is implied."
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "calibration": "lidar-relative-range",
+  "status": "relative_scale_fit_only",
+  "input_file": "D:\\IIRE\\data\\20261026_lidar_calibration_01\\calibration\\relative_range.csv",
+  "samples": 297,
+  "distinct_displacements": 3,
+  "displacement_definition": "Signed radar displacement along wall normal; positive moves away from wall; zero is initial position.",
+  "distance_definition": "Distance along the same wall-plane normal, in metres, from an unchanged point-cloud origin.",
+  "model": "measured_m = scale * displacement_m + baseline_measured_intercept_m",
+  "fit_weighting": "Equal weight per frame observation; groups with more frames have more fit weight.",
+  "scale": 1.0852334601553844,
+  "baseline_measured_intercept_m": 1.1083370586567032,
+  "intercept_note": "Contains unknown initial wall distance and sensor offset; this is NOT an absolute range bias.",
+  "relative_correction": "corrected_delta_m = (measured_at_position_m - measured_at_zero_m) / scale",
+  "calibrated_displacement_interval_m": [
+    0.0,
+    1.0
+  ],
+  "group_error_metric_scope": "Equal weight per nonzero displacement group, relative to empirical zero-group mean; zero group excluded from summary metrics.",
+  "fit_residual_frame_rmse_m": 0.008390553525754744,
+  "fit_residual_degrees_of_freedom": 295,
+  "zero_group_measured_mean_m": 1.1141257734945755,
+  "relative_group_error_before": {
+    "mean_error_m": 0.05524202285972957,
+    "rmse_m": 0.06285831210503559,
+    "max_abs_error_m": 0.08523346015538413
+  },
+  "relative_group_error_after": {
+    "mean_error_m": -0.008001109969061837,
+    "rmse_m": 0.011315278232285668,
+    "max_abs_error_m": 0.016002219938123452
+  },
+  "groups": [
+    {
+      "displacement_m": 0.0,
+      "frames": 99,
+      "measured_mean_m": 1.1141257734945755,
+      "frame_sample_std_m": 0.0023749343729883503,
+      "scale_corrected_frame_sample_std_m": 0.0021884087251127565,
+      "measured_delta_from_zero_group_m": 0.0,
+      "corrected_delta_from_zero_group_m": 0.0,
+      "relative_error_before_m": 0.0,
+      "relative_error_after_m": 0.0
+    },
+    {
+      "displacement_m": 0.5,
+      "frames": 99,
+      "measured_mean_m": 1.6393763590586505,
+      "frame_sample_std_m": 0.001650900919340391,
+      "scale_corrected_frame_sample_std_m": 0.0015212403413215937,
+      "measured_delta_from_zero_group_m": 0.525250585564075,
+      "corrected_delta_from_zero_group_m": 0.48399778006187655,
+      "relative_error_before_m": 0.025250585564075,
+      "relative_error_after_m": -0.016002219938123452
+    },
+    {
+      "displacement_m": 1.0,
+      "frames": 99,
+      "measured_mean_m": 2.1993592336499597,
+      "frame_sample_std_m": 0.0013735432713054855,
+      "scale_corrected_frame_sample_std_m": 0.0012656661646875695,
+      "measured_delta_from_zero_group_m": 1.0852334601553841,
+      "corrected_delta_from_zero_group_m": 0.9999999999999998,
+      "relative_error_before_m": 0.08523346015538413,
+      "relative_error_after_m": -2.220446049250313e-16
+    }
+  ],
+  "absolute_range_bias_estimated": false,
+  "extrinsics_estimated": false,
+  "independent_validation_performed": false,
+  "validation_input_evaluated": false,
+  "limitations": [
+    "Only relative range scale is estimated; no absolute range bias or absolute accuracy is established.",
+    "Top-level error metrics use fitting data; optional validation metrics use the separate supplied CSV, whose capture independence cannot be verified by this tool.",
+    "The baseline mean is shared by all reported displacement errors, so those errors are correlated.",
+    "Frame sample standard deviation describes observed repetition at each position; temporal filtering and frame correlation can reduce it without improving accuracy.",
+    "Ruler uncertainty, normal alignment, pose changes, target material, multipath and temperature affect results.",
+    "Use only the measured displacement interval with the same target, ROI and sensor settings; extrapolation is unvalidated.",
+    "Does not estimate IMU-LiDAR extrinsics or sensor time alignment."
+  ]
+}

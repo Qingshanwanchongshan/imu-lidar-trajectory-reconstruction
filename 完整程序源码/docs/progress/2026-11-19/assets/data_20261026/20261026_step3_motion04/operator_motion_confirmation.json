@@ -1,0 +1,17 @@
+{
+  "source": "direct_user_reply_in_this_chat",
+  "recorded_utc": "2026-10-26T13:15:16.944097+00:00",
+  "user_reply_verbatim": "两段均完成，基本连续运动",
+  "question_context": "约100秒短距离往返与约100秒左右转动，是否完成、有无明显停顿",
+  "motion_modes_user_confirmed": [
+    "short_linear_back_and_forth",
+    "slow_left_right_rotation"
+  ],
+  "operator_reported_duration_s_approx": 200,
+  "duration_is_independent_measurement": false,
+  "single_rigid_assembly_user_confirmed": true,
+  "available_motion_area_m_user_reported": [
+    2,
+    5
+  ]
+}

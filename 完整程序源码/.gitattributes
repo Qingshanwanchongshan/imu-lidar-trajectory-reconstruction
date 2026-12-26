@@ -1,0 +1,13 @@
+# Preserve recorded binary sensor data byte for byte.
+*.pcd binary
+*.xbin binary
+*.npz binary
+*.bin binary
+*.whl binary
+*.pdf binary
+*.docx binary
+*.pptx binary
+*.xlsx binary
+
+# Keep POSIX shell scripts using LF line endings for WSL execution.
+*.sh text eol=lf

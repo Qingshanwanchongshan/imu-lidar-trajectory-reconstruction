@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "calibration": "imu-six-face",
+  "status": "offline_fit_passed",
+  "input_file": "D:\\资料\\作业\\智能机器人\\26-27-intelligent-interactive-robot-trajectory-reconstruction\\data\\20261206_imu_cal\\prepared\\fit.csv",
+  "samples": 14370,
+  "axis_order": [
+    "x",
+    "y",
+    "z"
+  ],
+  "gravity_m_s2": 9.80665,
+  "timestamp_mode": "host_receive_batched",
+  "timestamp_note": "Equal receive times are retained and all original samples contribute to statistics; no sensor sampling times are inferred or manufactured.",
+  "accelerometer": {
+    "model": "measured_i = scale_i * specific_force_i + bias_i",
+    "bias_m_s2": [
+      -0.020126158694024454,
+      0.03093194534221766,
+      0.01808113121577648
+    ],
+    "scale": [
+      0.9990996240877841,
+      0.9991496835189223,
+      0.9988884182670594
+    ],
+    "correction": "specific_force_i = (measured_i - bias_i) / scale_i",
+    "preserves_gravity": true
+  },
+  "gyroscope": {
+    "bias_rad_s": [
+      0.0006541232079193557,
+      -0.001756238505965075,
+      -0.0007526340920781216
+    ],
+    "correction": "angular_rate_i = measured_i - bias_i",
+    "max_face_mean_deviation_rad_s": 0.0003597144087694462
+  },
+  "quality_checks": {
+    "min_samples_per_face": 20,
+    "min_duration_s_per_face": 1.0,
+    "max_accel_vector_sample_std_m_s2": 0.15,
+    "max_gyro_vector_sample_std_rad_s": 0.01,
+    "max_corrected_face_mean_error_g": 0.15,
+    "observed_max_face_mean_error_m_s2": 0.292762068614406,
+    "max_pose_tilt_deg": 3.0,
+    "observed_max_pose_tilt_deg": 1.7099672610429093,
+    "requested_accelerometer_scale_bounds": [
+      null,
+      null
+    ],
+    "threshold_note": "Input screening thresholds are engineering choices, not manufacturer accuracy specifications."
+  },
+  "faces": {
+    "+x": {
+      "samples": 2396,
+      "duration_s": 11.9634142,
+      "distinct_timestamp_count": 981,
+      "duplicate_timestamp_count": 1415,
+      "accel_m_s2": {
+        "mean": [
+          9.777694169866443,
+          0.07387959641068446,
+          0.1816396297996661
+        ],
+        "sample_std": [
+          0.005314142032255364,
+          0.005927766157697703,
+          0.005930238743381242
+        ],
+        "vector_std": 0.00992704632369716
+      },
+      "gyro_rad_s": {
+        "mean": [
+          0.0008356171862974175,
+          -0.0017991124324473382,
+          -0.0008274514055261209
+        ],
+        "sample_std": [
+          0.0010279730722462094,
+          0.0009060527005703029,
+          0.0008187467377675087
+        ],
+        "vector_std": 0.0015962475854575276
+      },
+      "corrected_accel_mean_m_s2": [
+        9.80665,
+        0.04298420124320987,
+        0.16374050954324026
+      ],
+      "expected_accel_mean_m_s2": [
+        9.80665,
+        0.0,
+        0.0
+      ],
+      "corrected_mean_error_m_s2": 0.16928849937900897,
+      "corrected_gravity_direction_tilt_deg": 0.9889771968453832
+    },
+    "-x": {
+      "samples": 2393,
+      "duration_s": 11.9504267,
+      "distinct_timestamp_count": 1026,
+      "duplicate_timestamp_count": 1367,
+      "accel_m_s2": {
+        "mean": [
+          -9.817946487254492,
+          -0.1336328006686168,
+          -0.2236869264521521
+        ],
+        "sample_std": [
+          0.005348154640165709,
+          0.00503575168778236,
+          0.005902813237558692
+        ],
+        "vector_std": 0.00942362760478294
+      },
+      "gyro_rad_s": {
+        "mean": [
+          0.0007504105915793998,
+          -0.0017008556297080063,
+          -0.0006412683486373506
+        ],
+        "sample_std": [
+          0.0009678963450779836,
+          0.0009024254506958835,
+          0.0007829664033212753
+        ],
+        "vector_std": 0.0015376057419276379
+      },
+      "corrected_accel_mean_m_s2": [
+        -9.80665,
+        -0.16470479721441844,
+        -0.2420371016888598
+      ],
+      "expected_accel_mean_m_s2": [
+        -9.80665,
+        0.0,
+        0.0
+      ],
+      "corrected_mean_error_m_s2": 0.292762068614406,
+      "corrected_gravity_direction_tilt_deg": 1.7099672610429093
+    },
+    "+y": {
+      "samples": 2394,
+      "duration_s": 11.9562493,
+      "distinct_timestamp_count": 921,
+      "duplicate_timestamp_count": 1473,
+      "accel_m_s2": {
+        "mean": [
+          -0.08483090267335004,
+          9.829243189223057,
+          0.22360943107769424
+        ],
+        "sample_std": [
+          0.005305909061252954,
+          0.005154976793087211,
+          0.006046730543614641
+        ],
+        "vector_std": 0.009554549019741126
+      },
+      "gyro_rad_s": {
+        "mean": [
+          0.0007657638144183095,
+          -0.0016063094319759294,
+          -0.0007289615641426968
+        ],
+        "sample_std": [
+          0.0009507368884984142,
+          0.0008959008253960614,
+          0.0007894680638079804
+        ],
+        "vector_std": 0.0015263678271863934
+      },
+      "corrected_accel_mean_m_s2": [
+        -0.06476305507411584,
+        9.80665,
+        0.20575701560188517
+      ],
+      "expected_accel_mean_m_s2": [
+        0.0,
+        9.80665,
+        0.0
+      ],
+      "corrected_mean_error_m_s2": 0.21570860616101384,
+      "corrected_gravity_direction_tilt_deg": 1.2600837251286154
+    },
+    "-y": {
+      "samples": 2395,
+      "duration_s": 11.961801,
+      "distinct_timestamp_count": 887,
+      "duplicate_timestamp_count": 1508,
+      "accel_m_s2": {
+        "mean": [
+          0.0871679903966597,
+          -9.767379298538621,
+          -0.188515333611691
+        ],
+        "sample_std": [
+          0.005171466523014009,
+          0.004995653963140587,
+          0.005799875140837805
+        ],
+        "vector_std": 0.009237920554291708
+      },
+      "gyro_rad_s": {
+        "mean": [
+          0.0007421796135829991,
+          -0.0015836021390928999,
+          -0.0006816349142943669
+        ],
+        "sample_std": [
+          0.000976821584644171,
+          0.000882477196436856,
+          0.000759153877865747
+        ],
+        "vector_std": 0.0015196252895817457
+      },
+      "corrected_accel_mean_m_s2": [
+        0.10739084121730882,
+        -9.80665,
+        -0.20682636924140665
+      ],
+      "expected_accel_mean_m_s2": [
+        0.0,
+        -9.80665,
+        0.0
+      ],
+      "corrected_mean_error_m_s2": 0.23304493084155237,
+      "corrected_gravity_direction_tilt_deg": 1.3613189340673024
+    },
+    "+z": {
+      "samples": 2397,
+      "duration_s": 11.9680541,
+      "distinct_timestamp_count": 1124,
+      "duplicate_timestamp_count": 1273,
+      "accel_m_s2": {
+        "mean": [
+          -0.17128473800584063,
+          -0.17422123279098872,
+          9.813830238214434
+        ],
+        "sample_std": [
+          0.0056661298981152365,
+          0.005531353256870925,
+          0.006294403602467788
+        ],
+        "vector_std": 0.010115355336584643
+      },
+      "gyro_rad_s": {
+        "mean": [
+          0.0005022587870134773,
+          -0.001992235309135931,
+          -0.0007665179458927633
+        ],
+        "sample_std": [
+          0.0009232482680882624,
+          0.0008980958244361488,
+          0.0007539735878013975
+        ],
+        "vector_std": 0.0014924609360046023
+      },
+      "corrected_accel_mean_m_s2": [
+        -0.15129480150673633,
+        -0.20532777172152417,
+        9.80665
+      ],
+      "expected_accel_mean_m_s2": [
+        0.0,
+        0.0,
+        9.80665
+      ],
+      "corrected_mean_error_m_s2": 0.25504825191145514,
+      "corrected_gravity_direction_tilt_deg": 1.4897946758805332
+    },
+    "-z": {
+      "samples": 2395,
+      "duration_s": 11.9609866,
+      "distinct_timestamp_count": 1039,
+      "duplicate_timestamp_count": 1356,
+      "accel_m_s2": {
+        "mean": [
+          -0.04723139916492693,
+          0.11526681920668058,
+          -9.777667975782881
+        ],
+        "sample_std": [
+          0.005269730586373942,
+          0.004970511312101051,
+          0.00591387745278547
+        ],
+        "vector_std": 0.009351469920993914
+      },
+      "gyro_rad_s": {
+        "mean": [
+          0.00032868731317870734,
+          -0.0018549922678105844,
+          -0.0008698246583028235
+        ],
+        "sample_std": [
+          0.0009444476320237689,
+          0.0009071600485506546,
+          0.0007731322690194195
+        ],
+        "vector_std": 0.0015207413286686354
+      },
+      "corrected_accel_mean_m_s2": [
+        -0.02712966736990877,
+        0.08440664622686211,
+        -9.80665
+      ],
+      "expected_accel_mean_m_s2": [
+        0.0,
+        0.0,
+        -9.80665
+      ],
+      "corrected_mean_error_m_s2": 0.08865946525255242,
+      "corrected_gravity_direction_tilt_deg": 0.5179826729699786
+    }
+  },
+  "limitations": [
+    "Estimates only per-axis accelerometer bias/scale and constant gyroscope bias.",
+    "Does not estimate cross-axis misalignment, gyro scale, temperature dependence, time offset, or IMU-LiDAR extrinsics.",
+    "Labels describe measured specific force: +x means +g on x while stationary; gravity is not a zero bias.",
+    "Low fluctuations do not prove stillness; sustained rotation and fixture errors require independent checks.",
+    "Default gravity is standard gravity; use measured local gravity via --gravity when available.",
+    "Fit checks use the calibration data, not an independent hardware accuracy validation.",
+    "Pose tilt is estimated after the diagonal bias/scale fit; correlated fixture errors can be absorbed by that model and need independent fixture checks.",
+    "Optional scale bounds are operator-supplied plausibility checks; the generic fitter cannot identify wrong units from six static means alone."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "sensors": {
+    "imu_acc_noise": 0.005,
+    "imu_gyro_noise": 0.001,
+    "imu_int_noise": 0.001,
+    "imu_bias_noise_acc": 0.0001,
+    "imu_bias_noise_gyro": 5e-06,
+    "global_shutter_lidar": true,
+    "T_lidar_imu": [
+      -0.0315,
+      0.0,
+      0.055,
+      0.002778218353,
+      0.016049699646,
+      -0.027055135257,
+      0.999501229764
+    ],
+    "intensity_field": "intensity",
+    "ring_field": "",
+    "autoconf_perpoint_times": false,
+    "autoconf_prefer_frame_time": true,
+    "perpoint_relative_time": true,
+    "perpoint_time_scale": 1.0,
+    "global_shutter_camera": true,
+    "image_size": [
+      752,
+      480
+    ],
+    "T_lidar_camera": [
+      -0.0032,
+      -0.05292,
+      0.00108,
+      0.00837,
+      0.72559,
+      -0.00328,
+      0.68807
+    ],
+    "intrinsics": [
+      815.498895336274,
+      817.4904316140473,
+      830.3149255906893,
+      639.4531613962971
+    ],
+    "distortion_model": "plumb_bob",
+    "distortion_coeffs": [
+      -0.02295507941388206,
+      0.0681131726659881,
+      -0.0005798510962983399,
+      0.00128686963241809,
+      -0.03279627881588615
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "input_counts": {
+    "imu": 45305,
+    "points": 2201
+  },
+  "snapshots": 218,
+  "first_time_s": 0.697058916,
+  "last_time_s": 216.908397674,
+  "snapshot_bytes": 214560812,
+  "all_headers_and_sizes_valid": true,
+  "historical_pose_cutoffs_match_frames": true,
+  "origin_matches": true,
+  "position_accuracy_verified": false
+}

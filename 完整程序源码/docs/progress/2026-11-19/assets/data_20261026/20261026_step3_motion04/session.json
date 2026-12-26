@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "session_id": "b5cd07ad25204b5cac1182a746a8aad9",
+  "data_kind": "real_measurement",
+  "capture_started_utc": "2026-10-26T13:07:07.746442+00:00",
+  "capture_ended_utc": "2026-10-26T13:10:54.575454+00:00",
+  "requested_duration_s_after_both_streams_available": 220.0,
+  "stream_timeout_s": 2,
+  "requested_window_start_host_ns": 21492484248100,
+  "counts": {
+    "imu_bytes": 3035466,
+    "imu_chunks": 90672,
+    "lidar_frames": 2201,
+    "queue_overflows": 0,
+    "max_queue_depth": 1
+  },
+  "errors": [],
+  "interrupted": false,
+  "capture_status": "received_both_streams",
+  "timing": {
+    "host_clock_id": "LAPTOP-33E4GTL0:QPC:b5cd07ad25204b5cac1182a746a8aad9",
+    "host_clock_api": "Windows QueryPerformanceCounter, integer ticks * 1000000000 // frequency",
+    "qpc_frequency_hz": 10000000,
+    "imu_isolated_receiver_process": true,
+    "qpc_process_domain_verification": {
+      "session_id": "b5cd07ad25204b5cac1182a746a8aad9",
+      "qpc_frequency_hz": 10000000,
+      "machine_name": "LAPTOP-33E4GTL0",
+      "bytes_received": 0,
+      "read_chunks": 0,
+      "last_host_ns": null,
+      "error": null,
+      "qpc_ticks": 214875249989,
+      "clock_api": "Windows QueryPerformanceCounter",
+      "parent_before_launch_ticks": 214872926532,
+      "parent_after_ready_ticks": 214875370024,
+      "same_machine_frequency_and_bracket_verified": true
+    },
+    "synchronization_level": "host_receive_time_only",
+    "imu_timestamp_reference": "Immediately after serial Read returns, before disk writes",
+    "lidar_timestamp_reference": "Manufacturer SDK frame callback entry before snapshot/queue/disk",
+    "hardware_sync_verified": false,
+    "device_clock_alignment_verified": false,
+    "sample_time_uncertainty_ns": null,
+    "transport_and_sdk_latency_calibrated": false
+  },
+  "lidar": {
+    "adapter": "original_XinTan_python_SDK",
+    "ip": "192.168.0.101",
+    "host_timestamp_reference": "SDK_frame_callback_entry",
+    "host_timestamp_limitations": "After UDP reassembly and SDK processing; includes processing, GIL and scheduler latency.",
+    "device_timestamp_used_for_cross_sensor_alignment": false,
+    "coordinate_system": "Camera: Z forward, X left, Y up",
+    "xyz_unit": "m",
+    "distance_unit": "mm",
+    "range_invalid_codes_preserved": true,
+    "sdk_host_filters": "clearAllSdkFilter; no optional host filters enabled",
+    "sdk_host_mirror": [
+      false,
+      false
+    ],
+    "sdk_host_corner_cut": false,
+    "device_persistent_configuration_commands_sent": false,
+    "stream_commands": [
+      "start IMG_POINTCLOUDAMP continuous",
+      "stop at close"
+    ],
+    "raw_format": "v3 Xbin: little-endian uint32 3 + SDK reassembled frame; UDP datagram headers not retained",
+    "device_info": {
+      "bootVersion": "BT-N1066-V0.28",
+      "chipid": [
+        300,
+        456
+      ],
+      "chipidStr": "300 456",
+      "fwVersion": "XTFW-RT-V2.34.2",
+      "ip": {
+        "hex": "c0a80065ffffff00c0a80001",
+        "bytes": [
+          192,
+          168,
+          0,
+          101,
+          255,
+          255,
+          255,
+          0,
+          192,
+          168,
+          0,
+          1
+        ]
+      },
+      "isCalibrated": {
+        "hex": "010101",
+        "bytes": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mac": {
+        "hex": "7822f633c60a",
+        "bytes": [
+          120,
+          34,
+          246,
+          51,
+          198,
+          10
+        ]
+      },
+      "sn": "XTM60B20250324000287",
+      "timeSyncType": 0,
+      "udpDestIp": {
+        "hex": "c0a80064",
+        "bytes": [
+          192,
+          168,
+          0,
+          100
+        ]
+      },
+      "udpDestPort": 7687
+    },
+    "device_config": {
+      "bBinningH": 0,
+      "bBinningV": 0,
+      "bCompensateOn": 3,
+      "bcut_filteron": 0,
+      "cut_distance0": 1000,
+      "cut_distance1": 5000,
+      "cut_intgrttime0": 100,
+      "cut_intgrttime1": 1800,
+      "endianType": 0,
+      "freq": {
+        "hex": "01010107",
+        "bytes": [
+          1,
+          1,
+          1,
+          7
+        ]
+      },
+      "freqChannel": 0,
+      "hdrMode": 1,
+      "imgType": 1,
+      "integrationTimeGs": 2000,
+      "integrationTimes": [
+        1600,
+        200,
+        30,
+        1600
+      ],
+      "isFilterOn": 94,
+      "maxfps": 10,
+      "miniAmp": 70,
+      "modFreq": 3,
+      "ptpdomain": 0,
+      "roi": [
+        0,
+        0,
+        159,
+        59
+      ],
+      "setmaxfps": 10,
+      "vcsel": 3,
+      "version": 3
+    },
+    "lens_parameters": {
+      "cx": 79.88151550292969,
+      "cy": 26.922452926635742,
+      "fx": 79.9442138671875,
+      "fy": 82.73125457763672,
+      "k1": -0.30216842889785767,
+      "k2": 0.09576809406280518,
+      "k3": -0.014227651059627533,
+      "p1": 0.0003498858422972262,
+      "p2": -0.0005644781631417572
+    },
+    "frame_callbacks": 2201
+  },
+  "software": {
+    "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+    "gil_switch_interval_s": 0.001
+  },
+  "motion": {
+    "instruction_cues": [
+      {
+        "t_host_ns": 21492484842900,
+        "elapsed_s": 0.0005869,
+        "mode": "stationary_start",
+        "performed_user_confirmed": false,
+        "evidence": "controller_instruction_cue_only"
+      },
+      {
+        "t_host_ns": 21502491373000,
+        "elapsed_s": 10.0071171,
+        "mode": "short_linear_back_and_forth",
+        "performed_user_confirmed": false,
+        "evidence": "controller_instruction_cue_only"
+      },
+      {
+        "t_host_ns": 21602488717500,
+        "elapsed_s": 110.0044633,
+        "mode": "slow_left_right_rotation",
+        "performed_user_confirmed": false,
+        "evidence": "controller_instruction_cue_only"
+      },
+      {
+        "t_host_ns": 21702487740000,
+        "elapsed_s": 210.0034821,
+        "mode": "stationary_end",
+        "performed_user_confirmed": false,
+        "evidence": "controller_instruction_cue_only"
+      }
+    ],
+    "segments": [
+      {
+        "start_host_ns": 21502491373000,
+        "end_host_ns": 21602488717500,
+        "mode": "short_linear_back_and_forth",
+        "time_boundaries_are_controller_instructions": true,
+        "actual_motion_mode_user_confirmed": true,
+        "actual_motion_start_end_independently_verified": false
+      },
+      {
+        "start_host_ns": 21602488717500,
+        "end_host_ns": 21702487740000,
+        "mode": "slow_left_right_rotation",
+        "time_boundaries_are_controller_instructions": true,
+        "actual_motion_mode_user_confirmed": true,
+        "actual_motion_start_end_independently_verified": false
+      }
+    ],
+    "effective_motion_duration_s_verified": null,
+    "two_motion_modes_verified": false,
+    "operator_confirmation_path": "operator_motion_confirmation.json",
+    "operator_reported_effective_motion_duration_s_approx": 200,
+    "two_motion_modes_user_confirmed": true,
+    "effective_motion_duration_independently_verified": false,
+    "ending_static_reference_path": "../20261026_step3_static_end01",
+    "ending_static_instruction_delivered_after_main_capture": true
+  },
+  "step3_full_experiment_completed": false,
+  "limitations": [
+    "Times align host observations, not hardware sensor sample times.",
+    "No motion labels or rigid installation are inferred from recording.",
+    "Device timestamps retain their original independent epochs."
+  ],
+  "imu_validation_status": "pass",
+  "alignment_status": "pass",
+  "overall_status": "pass",
+  "scene_annotations_path": "scene_annotations.json",
+  "step3_host_receive_time_workflow_completed": true,
+  "validation": {
+    "software_tests_passed": 149,
+    "file_integrity_report": "file_integrity.json",
+    "sampling_sync_accuracy_verified": false,
+    "motion_requirement_evidence": "operator_confirmation_approximately_200s_two_modes"
+  }
+}

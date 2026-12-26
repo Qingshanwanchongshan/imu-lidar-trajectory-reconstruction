@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "run_id": "range_200cm_01",
+  "data_kind": "real_measurement",
+  "status": "captured_operator_declared_body_reference",
+  "date_local": "2026-10-26",
+  "timezone": "Asia/Shanghai",
+  "operator_report": "2米档已摆好，实际读数2000毫米",
+  "operator_reported_wall_to_body_reference_m": 2.0,
+  "physical_reference": "Same front-housing mark and wall as first run; user reports setup ready. Quantitative perpendicularity and rigid pose were not independently measured.",
+  "tape_smallest_division_m": 0.001,
+  "reference_uncertainty_m": null,
+  "optical_origin_distance_m": null,
+  "original_recording_directory": "C:/xt-pcds/20261026-20-23-12",
+  "original_converted_directory": "C:/xt-pcds/20261026-20-23-12_pcd",
+  "gui_record_counter": 100,
+  "retained_xbin_files": 99,
+  "retained_pcd_files": 99,
+  "file_labels": "1..99; vendor export labels, not independently decoded hardware frame counters",
+  "actual_sampling_duration_s_verified": null,
+  "timestamp_note": "No sensor/host receive time index decoded; filenames and modification times are not sampling timestamps.",
+  "nominal_ui_rate_hz": 10,
+  "conversion": "Vendor Filters / Xbin batch convert to PCD",
+  "pcd_xyz_unit": "m",
+  "unit_check_reference_run_id": "range_100cm_01; unchanged exporter/format and same device",
+  "analysis_roi_half_open_uv": [
+    60,
+    20,
+    100,
+    40
+  ],
+  "analysis_report_relative_to_session": "calibration\\range_200cm_01_plane.json",
+  "normal_distance_mean_m": 2.1993592336499597,
+  "normal_distance_frame_sample_std_m": 0.0013735432713054855,
+  "plane_residual_rms_mean_m": 0.008187052191537801,
+  "minimum_valid_fraction": 1.0,
+  "first_to_last_10_distance_change_m": 0.0016337580616854197,
+  "mean_normal_stored_xyz": [
+    0.15991662696153106,
+    -0.010945947270367608,
+    0.987069834743014
+  ],
+  "apparent_mean_normal_change_from_first_run_deg": 4.1340487693586585,
+  "difference_from_body_reference_m": 0.19935923364995967,
+  "quality_notes": [
+    "All 99 frames had 800/800 valid points in the fixed ROI.",
+    "GUI counter 100 but actual saved files 1..99; no file or timestamp was manufactured.",
+    "Both original and converted file sets have 99 distinct SHA256 hashes; copies match originals.",
+    "Filters were enabled as listed in settings_observed.json; repeated frames are not assumed statistically independent.",
+    "Across-run apparent normal direction changed; this may reflect pose or measurement distortion and limits comparability.",
+    "No accepted range correction or complete calibration is established by two positions."
+  ]
+}

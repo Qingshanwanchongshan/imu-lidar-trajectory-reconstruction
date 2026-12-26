@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "input_counts": {
+    "imu": 45305,
+    "points": 2201
+  },
+  "aligned_frames": 2170,
+  "map_points": 80000,
+  "current_points": 6000,
+  "ply_matches_snapshot": true,
+  "point_coordinates_finite": true,
+  "origin_matches_trajectory": true,
+  "path_span_m": [
+    3.815995909583367,
+    6.984149079996503,
+    4.412522223107857
+  ],
+  "max_distance_from_start_m": 6.5481446057496004,
+  "position_accuracy_verified": false
+}

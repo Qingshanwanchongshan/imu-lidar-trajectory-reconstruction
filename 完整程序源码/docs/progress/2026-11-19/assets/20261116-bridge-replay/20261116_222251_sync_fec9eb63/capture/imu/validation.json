@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "validation": "h30_read_only_raw_data",
+  "status": "fail",
+  "failures": [
+    "Frame-counter continuity anomaly needs investigation; this alone does not prove packet loss"
+  ],
+  "raw_sha256_verified": "6d904926193205bec9546bd52f567f68bf1d45e7b7df51b4770d463da0ce5ec3",
+  "data_kind": "real_measurement",
+  "port": "COM12",
+  "baud_rate": 460800,
+  "serial_mode": "8N1, no flow control, DTR false, RTS false",
+  "sensor_payload_bytes_sent_during_capture": 0,
+  "sensor_configuration_changed_during_capture": false,
+  "parsing": {
+    "checksum_valid_frames": 24959,
+    "checksum_failure_candidates": 0,
+    "incomplete_length_candidates_before_later_valid_frame": 0,
+    "checksum_verified_bytes": 1971761,
+    "unframed_bytes": 1,
+    "leading_unframed_bytes": 0,
+    "trailing_unframed_bytes": 1,
+    "trailing_incomplete_frame_bytes": 0,
+    "malformed_tlv_frames": 0,
+    "tlv_type_length_counts": {
+      "0x10/12": 24959,
+      "0x20/12": 24959,
+      "0x40/12": 24959,
+      "0x41/16": 24959,
+      "0x51/4": 24959,
+      "0x52/4": 24959
+    },
+    "checksum_note": "Counts are candidate headers, not a proven number of lost or corrupted sensor packets.",
+    "boundary_note": "Recording may start/end inside a frame; unframed boundary bytes alone do not prove transmission loss."
+  },
+  "frames_with_acceleration_and_angular_velocity": 24959,
+  "sequence": {
+    "first_tid": 7476,
+    "last_tid": 1825,
+    "verified_60000_to_1_wraps": 0,
+    "out_of_range_tid_count": 0,
+    "unexpected_transitions": 1,
+    "anomaly_examples": [
+      {
+        "frame_index": 23134,
+        "previous": 30609,
+        "current": 1,
+        "expected": 30610
+      }
+    ],
+    "note": "TID is a frame counter, not a sampling timestamp. Unexpected transitions need investigation and do not alone establish packet loss."
+  },
+  "receive_timing": {
+    "clock_api": "Windows QueryPerformanceCounter, integer ticks * 1000000000 // frequency",
+    "timestamp_reference": "Last byte of frame belongs to the serial Read chunk whose completion is timestamped",
+    "first_frame_host_ns": 215369594774800,
+    "last_frame_host_ns": 215494381838300,
+    "host_receive_coverage_s": 124.7870635,
+    "frame_count_rate_hz_over_host_coverage": 200.0047064173443,
+    "consecutive_equal_frame_receive_timestamps": 15,
+    "chunks_containing_multiple_complete_frames": 12,
+    "max_complete_frames_assigned_to_one_chunk": 3,
+    "interpolated_or_artificial_receive_timestamps": false
+  },
+  "sample_timestamp": {
+    "available_frames": 24959,
+    "all_frames_have_device_sample_timestamp": true,
+    "t_device_ns_definition": "Unaligned uint32 sampling timestamp in microseconds multiplied exactly by 1000; no wrap extension or host offset applied",
+    "uint32_microsecond_wrap_period_s": 4294.967296,
+    "device_clock_alignment_verified": false
+  },
+  "field_statistics": {
+    "ax_m_s2": {
+      "count": 24959,
+      "mean": -0.022279501582595455,
+      "sample_std": 0.4287907535923015,
+      "min": -3.489242,
+      "max": 2.8447839999999998
+    },
+    "ay_m_s2": {
+      "count": 24959,
+      "mean": 9.81690076625666,
+      "sample_std": 0.9012770283448391,
+      "min": 3.931654,
+      "max": 14.934322
+    },
+    "az_m_s2": {
+      "count": 24959,
+      "mean": 0.05508196858848511,
+      "sample_std": 0.5206879249826921,
+      "min": -3.8083639999999996,
+      "max": 7.046582
+    },
+    "gx_deg_s": {
+      "count": 24959,
+      "mean": 0.027809422052165553,
+      "sample_std": 3.3242779371465785,
+      "min": -23.140168,
+      "max": 48.786348
+    },
+    "gy_deg_s": {
+      "count": 24959,
+      "mean": 5.6966613126727825,
+      "sample_std": 11.709580045616704,
+      "min": -51.467652,
+      "max": 81.577632
+    },
+    "gz_deg_s": {
+      "count": 24959,
+      "mean": -0.04204207544372771,
+      "sample_std": 2.4662345670951176,
+      "min": -23.263942,
+      "max": 32.683208
+    },
+    "gx_rad_s": {
+      "count": 24959,
+      "mean": 0.00048536597788700713,
+      "sample_std": 0.05801959525461291,
+      "min": -0.4038721210646312,
+      "max": 0.8514824026237505
+    },
+    "gy_rad_s": {
+      "count": 24959,
+      "mean": 0.09942549627712223,
+      "sample_std": 0.2043707258218393,
+      "min": -0.8982799856706446,
+      "max": 1.4237982743802866
+    },
+    "gz_rad_s": {
+      "count": 24959,
+      "mean": -0.0007337726408649046,
+      "sample_std": 0.04304391332230681,
+      "min": -0.40603238489299465,
+      "max": 0.5704295897141509
+    },
+    "pitch_deg": {
+      "count": 24959,
+      "mean": 0.37066841103409587,
+      "sample_std": 0.4177494560794702,
+      "min": -2.0079789999999997,
+      "max": 2.147482
+    },
+    "roll_deg": {
+      "count": 24959,
+      "mean": 89.82777682599462,
+      "sample_std": 0.37932916719490684,
+      "min": 86.875496,
+      "max": 91.213872
+    },
+    "yaw_deg": {
+      "count": 24959,
+      "mean": -26.008771084698907,
+      "sample_std": 73.36287234694929,
+      "min": -179.884848,
+      "max": 179.964624
+    },
+    "q0": {
+      "count": 24959,
+      "mean": 0.55886325445731,
+      "sample_std": 0.16787292873981816,
+      "min": -0.001352,
+      "max": 0.709005
+    },
+    "q1": {
+      "count": 24959,
+      "mean": 0.5580640707961055,
+      "sample_std": 0.1677222935308831,
+      "min": -0.00123,
+      "max": 0.709295
+    },
+    "q2": {
+      "count": 24959,
+      "mean": -0.14925955334748986,
+      "sample_std": 0.36967327255279053,
+      "min": -0.709537,
+      "max": 0.709591
+    },
+    "q3": {
+      "count": 24959,
+      "mean": -0.15513738747545974,
+      "sample_std": 0.37004251693963364,
+      "min": -0.7081149999999999,
+      "max": 0.708778
+    },
+    "qw": {
+      "count": 24959,
+      "mean": 0.55886325445731,
+      "sample_std": 0.16787292873981816,
+      "min": -0.001352,
+      "max": 0.709005
+    },
+    "qx": {
+      "count": 24959,
+      "mean": 0.5580640707961055,
+      "sample_std": 0.1677222935308831,
+      "min": -0.00123,
+      "max": 0.709295
+    },
+    "qy": {
+      "count": 24959,
+      "mean": -0.14925955334748986,
+      "sample_std": 0.36967327255279053,
+      "min": -0.709537,
+      "max": 0.709591
+    },
+    "qz": {
+      "count": 24959,
+      "mean": -0.15513738747545974,
+      "sample_std": 0.37004251693963364,
+      "min": -0.7081149999999999,
+      "max": 0.708778
+    },
+    "sample_timestamp_us_raw": {
+      "count": 24959,
+      "mean": 78609708.80860612,
+      "sample_std": 41667584.91219506,
+      "min": 0,
+      "max": 144462067
+    },
+    "dataready_timestamp_us_raw": {
+      "count": 24959,
+      "mean": 78610423.53828278,
+      "sample_std": 41667435.37955061,
+      "min": 1641,
+      "max": 144462662
+    },
+    "temperature_c": {
+      "count": 0,
+      "mean": null,
+      "sample_std": null,
+      "min": null,
+      "max": null
+    }
+  },
+  "norm_statistics": {
+    "acceleration_norm_m_s2": {
+      "count": 24959,
+      "mean": 9.840536359739199,
+      "sample_std": 0.8978721733176314,
+      "min": 4.399363073229123,
+      "max": 15.107697092543788
+    },
+    "angular_velocity_norm_rad_s": {
+      "count": 24959,
+      "mean": 0.16891413365219712,
+      "sample_std": 0.16834463804677297,
+      "min": 0.0003914612861601638,
+      "max": 1.4736391275496512
+    },
+    "quaternion_norm": {
+      "count": 24959,
+      "mean": 0.9999991652675329,
+      "sample_std": 2.946722948583296e-07,
+      "min": 0.9999982082353948,
+      "max": 1.0000000840544965
+    }
+  },
+  "synchronization_level": "serial_read_chunk_receive_time_only",
+  "hardware_sync_verified": false,
+  "stationary_state_verified": false,
+  "operator_reported_condition": "unspecified",
+  "stationary_state_operator_confirmed": false,
+  "stationary_state_independently_verified": false,
+  "quaternion_field_order": "q0=w, q1=x, q2=y, q3=z; supplied Yesense ROS2 yesense_node.cpp:344-347",
+  "calibration_completed": false,
+  "limitations": [
+    "Passing validates byte framing, checksums and decoded raw inertial output, not calibrated accuracy, axis alignment or synchronization.",
+    "Host times measure serial read completion and include device/USB/driver buffering and scheduling delays.",
+    "All frames completed in one read chunk retain the same receive time; no monotonic nanosecond offsets are invented.",
+    "Acceleration includes gravity; it is not free acceleration. Angular velocity is converted from protocol degrees/s to radians/s.",
+    "Any stationary state is an operator report, not an independently tracked reference. Vector statistics are observations, not sensor bias or noise specifications.",
+    "Euler payload order is pitch, roll, yaw. Quaternion aliases follow the supplied ROS2 driver; no reference-frame transform is inferred.",
+    "Missing data fields remain empty on each frame; values are never carried forward.",
+    "TID continuity cannot exclude loss of an entire frame-counter cycle, and a nominal 200 Hz rate is not a device-clock measurement."
+  ],
+  "capture_directory": "D:\\资料\\作业\\智能机器人\\26-27-intelligent-interactive-robot-trajectory-reconstruction\\data\\20261116_222251_sync_fec9eb63\\raw\\imu"
+}
