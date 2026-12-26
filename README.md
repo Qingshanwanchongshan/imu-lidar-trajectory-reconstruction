@@ -11,11 +11,11 @@
 
 [下载原始传感器数据](https://github.com/Qingshanwanchongshan/imu-lidar-trajectory-reconstruction/releases/tag/data-v1)
 
-数据按四次采集实验独立打包。解压到项目根目录即可保留原有目录结构。
+数据按四次采集实验独立打包。第 1、3 组分别有 11、16 个独立 ZIP，请下载所选组的全部分包，逐个解压到同一项目根目录并合并同名文件夹。第 2、4 组各下载一个 ZIP 即可。
 
 | 压缩包 | 采集场景 |
 | --- | --- |
-| sensor-data-1.zip | 12 月 5 日室内闭环测试 1 |
+| sensor-data-1-part01.zip 至 part11.zip | 12 月 5 日室内闭环测试 1 |
 | sensor-data-2.zip | 12 月 5 日室内闭环测试 2 |
-| sensor-data-3.zip | 12 月 5 日室内闭环测试 3 |
+| sensor-data-3-part01.zip 至 part16.zip | 12 月 5 日室内闭环测试 3 |
 | sensor-data-4.zip | 12 月 8 日主楼室内闭环测试 3 |
